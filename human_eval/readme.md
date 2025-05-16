@@ -1,0 +1,1 @@
+nohup bash run_human_eval.sh > ../log/human_eval/run_human_eval.log 2>&1 & disown
