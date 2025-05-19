@@ -1,8 +1,8 @@
 import pandas as pd 
 # MET-Meme
-dataset_pth = '/home/tuq24452/code/Text2Image/A_MemeAgent/dataset/'
-save_pth = '/home/tuq24452/code/Text2Image/A_MemeAgent/sample/'
-save_pth_v2 = '/home/lei/OWL/code/MemeAgent/sample_v2/'
+dataset_pth = 'xxx/dataset/'
+save_pth = 'xxx/sample/'
+save_pth_v2 = 'xxx/sample_v2/'
 
 df_text = pd.read_csv(dataset_pth + 'MET-Meme/data/v2/E_text.csv', encoding="GBK")
 df_label = pd.read_csv(dataset_pth + 'MET-Meme/data/v2/label_E.csv', encoding="GBK")
