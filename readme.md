@@ -67,7 +67,7 @@ bash ./human_eval/run_human_eval.sh
 ---
 ## Project Structure
 
-### `Multifaceted-Meme`
+### `Multifacet-Meme`
 The datasets used in our experiments include both preprocessed unlabled samples and instruction-tuning responses.
 
 ### `AiO-MemeAgents`
@@ -87,8 +87,6 @@ Prompt templates and instructions for all agents and tasks.
 Flask-based deployment for running local MLLMs in an API-ready environment.
 
 - `utils`
-
-
 
 ---
 
