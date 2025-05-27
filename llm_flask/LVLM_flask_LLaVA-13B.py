@@ -1,5 +1,6 @@
 import sys 
-sys.path.append('/home/lei/OWL/code/MemeAgent/code/llava_hf/LLaVA/llava')
+# download the LLaVA project from https://github.com/haotian-liu/LLaVA
+sys.path.append('your-path/llava_hf/LLaVA/llava')
 import os
 os.environ["CUDA_VISIBLE_DEVICES"] = "0"
 # Set CUDA visibility (optional)

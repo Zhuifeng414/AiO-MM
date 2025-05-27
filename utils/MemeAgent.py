@@ -535,9 +535,6 @@ def test_MemeManager():
     for item in res:
         print(item)
         
-
-
-
 if __name__ == '__main__':
     model_name = 'gpt-4o-mini'
     test_img_pth = data_base_pth + 'MET-Meme/data/v2/Eimages/Eimages/Eimages/image_ (30).jpg'

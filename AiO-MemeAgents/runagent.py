@@ -10,10 +10,6 @@ sample_base_pth = root_pth + 'sample_all/'
 res_base_pth = root_pth + 'code/res_all/'
 dataset_base_pth = root_pth + 'dataset/'
 
-#model_name = 'qwen2.5-vl-72b-instruct'
-#dataset_name = 'HatReD_WOAH5_sampled'
-#dataset_name = 'MET-Meme_sampled'
-#mode = 'debug'
 
 def run_agents(args):
     model_name = args.model_name
