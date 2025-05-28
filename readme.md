@@ -7,20 +7,6 @@ Extensive experiments with 5 backbone models and 2 public datasets demonstrate t
 
 ---
 
-## 📄 Tasks Covered
-
-We address the following 8 tasks in our multi-agent system:
-1. Figurative Language Understanding (T1)
-2. Social Category Classification (T2)
-3. Social Target Generation (T3)
-4. Sentiment Classification (T4)
-5. Intention Recognition (T5)
-6. Intensity Prediction (T6)
-7. Attack Type Classification (T7)
-8. Explanation Generation (T8)
-
-For detailed task definitions, refer to `Table 2` in our paper.
-
 ### Performance comparison by task between zero-shot AiO-MemeAgents with different backbones and the distilled AiO-LLaMAs.
 
 ![AiO_LLaMAs](./pic/AiO_LLaMAs.png)
