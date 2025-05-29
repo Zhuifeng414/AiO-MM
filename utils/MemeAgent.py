@@ -5,7 +5,7 @@ import pandas as pd
 from LVLM_lib import *
 
 import yaml
-with open('./config.yaml', 'r') as f:
+with open('your_root_path/utils/config.yaml', 'r') as f:
     config = yaml.safe_load(f)
 
 root_pth = config['env_root_path']
