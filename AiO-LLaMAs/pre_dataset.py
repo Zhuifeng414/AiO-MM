@@ -2,10 +2,13 @@ import os
 import random
 import pandas as pd 
 from PIL import Image
-
-root_pth = 'xxx'
-prompt_pth = root_pth + '/code/prompt/'
-img_base_pth = root_pth + 'dataset/'
+import yaml
+with open('your_root_path/utils/config.yaml', 'r') as f:
+    config = yaml.safe_load(f)
+    
+root_pth = config['env_root_path']
+prompt_pth = config['prompt_pth']
+img_base_pth = config['img_base_path']
 MET_img_base_pth = img_base_pth + 'MET-Meme/data/v2/Eimages/Eimages/Eimages/'
 Hat_img_base_pth = img_base_pth + 'FHM-v1/data/img/'
 

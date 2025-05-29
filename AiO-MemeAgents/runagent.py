@@ -4,12 +4,14 @@ import time
 import pandas as pd 
 from MemeAgent import * 
 from args_utils import *
-
-root_pth = 'xxx'
-sample_base_pth = root_pth + 'sample_all/'
-res_base_pth = root_pth + 'code/res_all/'
-dataset_base_pth = root_pth + 'dataset/'
-
+import yaml
+with open('your_root_path/utils/config.yaml', 'r') as f:
+    config = yaml.safe_load(f)
+    
+root_pth = config['env_root_path']
+sample_base_pth = config['data_base_pth']
+res_base_pth = root_pth + 'your_res_path/'
+dataset_base_pth = config['img_base_path']
 
 def run_agents(args):
     model_name = args.model_name

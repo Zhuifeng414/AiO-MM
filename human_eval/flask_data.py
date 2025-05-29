@@ -4,32 +4,27 @@ import time
 import pandas as pd 
 from flask import Flask, request, jsonify
 
-root_pth = 'xxx'
-sample_base_pth = root_pth + 'sample_v1/'
-res_base_pth = root_pth + 'code/res_v1/'
-prompt_base_pth = root_pth + 'code/prompt/'
-dataset_base_pth = root_pth + 'dataset/'
+import yaml
+with open('your_root_path/utils/config.yaml', 'r') as f:
+    config = yaml.safe_load(f)
+     
+root_pth = config['env_root_path']
+sample_base_pth = config['data_base_pth']
+res_base_pth = root_pth + 'your_res'
+prompt_base_pth = config['prompt_pth']
 dataset_name = 'HatReD_WOAH5_sampled'
 # dataset_name = 'MET-Meme_sampled'
 
 data_tmp = {}
 # if dataset_name == 'MET-Meme_sampled':
 dataset_name = 'MET-Meme_sampled'
-
-img_base_pth = dataset_base_pth + 'MET-Meme/data/v2/Eimages/Eimages/Eimages/'
+img_base_pth = config['img_base_path'] + 'MET-Meme/data/v2/Eimages/Eimages/Eimages/'
 df_input = pd.read_csv(sample_base_pth + dataset_name + '.csv')
 image_info_col = 'file_name'
 
-df_pred_qwen_7b_localfirst = pd.read_csv(res_base_pth + dataset_name + '/orig/Qwen2.5-VL-7B-Instruct_local-allfirst.csv')
-df_pred_qwen_7b_locallast = pd.read_csv(res_base_pth + dataset_name + '/orig/Qwen2.5-VL-7B-Instruct_local-alllast.csv')
-df_pred_qwen_7b_local = pd.concat([df_pred_qwen_7b_localfirst, df_pred_qwen_7b_locallast])
-#df_pred_qwen_7b_local = df_pred_qwen_7b_local.reset_index(drop=True)
-
-df_pred_llamafirst = pd.read_csv(res_base_pth + dataset_name + '/orig/Llama-3.2-11B-Vision-Instruct-allfirst.csv')
-df_pred_llamalast = pd.read_csv(res_base_pth + dataset_name + '/orig/Llama-3.2-11B-Vision-Instruct-alllast.csv')
-df_pred_llama = pd.concat([df_pred_llamafirst, df_pred_llamalast])
+df_pred_qwen_7b_local = pd.read_csv(res_base_pth + dataset_name + '/orig/Qwen2.5-VL-7B-Instruct_local-all.csv')
+df_pred_llama = pd.read_csv(res_base_pth + dataset_name + '/orig/Llama-3.2-11B-Vision-Instruct-all.csv')
 #df_pred_llama = df_pred_llama.reset_index(drop=True)
-
 df_pred_qwen_72b = pd.read_csv(res_base_pth + dataset_name + '/orig/qwen2.5-vl-72b-instruct-all.csv')
 df_pred_gpt_4o = pd.read_csv(res_base_pth + dataset_name + '/orig/gpt-4o-mini-all.csv')
 df_label = pd.read_csv(res_base_pth + dataset_name + '/orig/manager-gpt-4o-mini-all.csv')
@@ -55,7 +50,7 @@ data_tmp[dataset_name]['label'] = df_label
 data_tmp[dataset_name]['ft_llama'] = df_ft_llama
 
 dataset_name = 'HatReD_WOAH5_sampled'
-img_base_pth = dataset_base_pth + 'FHM-v1/data/img/'
+img_base_pth = config['img_base_path'] + 'FHM-v1/data/img/'
 df_input = pd.read_csv(sample_base_pth + dataset_name + '.csv')
 image_info_col = 'img'
 

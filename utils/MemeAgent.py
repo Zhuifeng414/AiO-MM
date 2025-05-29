@@ -3,11 +3,16 @@ import re
 import json
 import pandas as pd 
 from LVLM_lib import *
-root_pth = 'xxx'
-code_base_pth = root_pth + 'code/'
-data_base_pth = root_pth + 'dataset/'
-key_file_path = code_base_pth + 'utils/open_ai_key.json'
-prompt_pth = code_base_pth + 'prompt/'
+
+import yaml
+with open('./config.yaml', 'r') as f:
+    config = yaml.safe_load(f)
+
+root_pth = config['env_root_path']
+data_base_pth = config['data_base_pth']
+key_file_path = config['api_key_path']
+prompt_pth = config['prompt_pth']
+
 MAX_TOKENS = 400
 TEMP = 0.85
 def read_txt_file(file_path):

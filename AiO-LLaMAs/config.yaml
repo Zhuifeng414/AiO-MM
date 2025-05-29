@@ -1,5 +1,0 @@
-# config.yaml
-
-env_root_path: 'path to/MemeAgent/'
-
-api_key_path: 'path to/utils/open_ai_key.json'
