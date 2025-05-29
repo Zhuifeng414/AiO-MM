@@ -1,4 +1,5 @@
 import sys 
+# dowload https://github.com/haotian-liu/LLaVA
 sys.path.append('your_path_to/LLaVA/llava')
 import os
 os.environ["CUDA_VISIBLE_DEVICES"] = "0"
