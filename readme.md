@@ -3,13 +3,13 @@
 This repository contains the full implementation of **AiO-Meme**, a unified three-stage pipeline grounded in figurative language understanding for comprehensive, multifaceted meme analysis: (1) Zero-shot Multifaceted CMU use a multi-agent framework, **AiO-MemeAgents**; (2) Automatic Annotation for curating a high-quality dataset **Multifacet-Meme**; (3) Agentic Distillation, which transfers agentic collaborative into a workflow, **AiO-LLaMAs**, consisting of fine-tuned student models.
 Extensive experiments with 5 backbone models and 2 public datasets demonstrate the effectiveness and generalizability of our approach. 
 
-![AgentsMeme](./pic/AgentsMeme.png)
+![AgentsMeme](./pic/AgentsMemeRL.png)
 
 ---
 
 ### Performance comparison by task between zero-shot AiO-MemeAgents with different backbones and the distilled AiO-LLaMAs.
 
-![AiO_LLaMAs](./pic/AgentsMemeRL.png)
+![AiO_LLaMAs](./pic/AiO-Meme.png)
 
 ### How is figurative language used by meme creators in the context of multifaceted memes?
 ![figurative_usage](./pic/figurative_usage.png)
