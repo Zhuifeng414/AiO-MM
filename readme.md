@@ -9,7 +9,7 @@ Extensive experiments with 5 backbone models and 2 public datasets demonstrate t
 
 ### Performance comparison by task between zero-shot AiO-MemeAgents with different backbones and the distilled AiO-LLaMAs.
 
-![AiO_LLaMAs](./pic/AiO_LLaMAs.png)
+![AiO_LLaMAs](./pic/AgentsMemeRL.png)
 
 ### How is figurative language used by meme creators in the context of multifaceted memes?
 ![figurative_usage](./pic/figurative_usage.png)
