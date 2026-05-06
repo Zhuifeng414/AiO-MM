@@ -1,83 +1,168 @@
-# AiO-Meme: An All-in-One Multi-Agent Pipeline for Multifaceted Meme Understanding
+# AiO-MM: Agentic Decomposition and Distillation for Multifaceted Multimodal Content Understanding
 
-This repository contains the full implementation of **AiO-Meme**, a unified three-stage pipeline grounded in figurative language understanding for comprehensive, multifaceted meme analysis: (1) Zero-shot Multifaceted CMU use a multi-agent framework, **AiO-MemeAgents**; (2) Automatic Annotation for curating a high-quality dataset **Multifacet-Meme**; (3) Agentic Distillation, which transfers agentic collaborative into a workflow, **AiO-LLaMAs**, consisting of fine-tuned student models.
-Extensive experiments with 5 backbone models and 2 public datasets demonstrate the effectiveness and generalizability of our approach. 
+This repository contains the codebase for **AiO-MM**, our three-stage framework for **multifaceted multimodal content understanding**, instantiated on internet memes as a challenging testbed. The framework unifies:
+
+1. **AiO-MMAgents**: a zero-shot multi-agent system for multifaceted meme understanding
+2. **Human-AI Annotation**: a collaborative pipeline for building the **Multifacet-MM** dataset
+3. **Agentic Distillation**: distilling structured multi-agent reasoning into an efficient student model
+
+AiO-MM studies meme understanding across **eight tasks** spanning figurative, emotional, and social-harm dimensions:
+
+- `T1` Figurative language
+- `T2` Social category
+- `T3` Social target
+- `T4` Sentiment
+- `T5` Intention
+- `T6` Intensity
+- `T7` Attack type
+- `T8` Explanation
+
+Experiments in the current paper show that **AiO-MMAgents** achieves strong zero-shot performance on both **HatReD** and **MET-Meme**, while the distilled **AiO-MM** student model retains competitive performance at much lower deployment cost.
 
 ![AgentsMeme](./pic/AgentsMemeRL.png)
 
 ---
 
-### Performance comparison by task between zero-shot AiO-MemeAgents with different backbones and the distilled AiO-LLaMAs.
+## Framework Overview
 
-![AiO_LLaMAs](./pic/AiO_LLaMAs.png)
+### Stage 1: AiO-MMAgents
+AiO-MMAgents decomposes meme understanding into four interpretable components:
 
-### How is figurative language used by meme creators in the context of multifaceted memes?
+- **Figurative Agent**: identifies figurative expressions that help reveal implicit meme meaning
+- **Router**: selects relevant social categories for downstream analysis
+- **Experts Group**: performs category-specific analysis for harmful and social-harm-related dimensions
+- **Orchestrator**: aggregates all agent outputs into a unified structured report
+
+### Stage 2: Human-AI Annotation
+To build a unified dataset across all eight tasks, we use:
+
+- **Two AiO-MMAgents teams** with different backbone models
+- A **Manager Agent** that synthesizes both teams' outputs with background label information from source datasets
+- **Human verification** to resolve conflicts, remove low-quality outputs, and add new labels when needed
+
+This process produces **Multifacet-MM**, a high-quality multi-task dataset covering 3,300 memes and 26,400 task-sample pairs.
+
+### Stage 3: Agentic Distillation
+We distill the structured reasoning of the full agentic pipeline into a compact student model through:
+
+- **Reasoning SFT warm start** on reasoning chains derived from Multifacet-MM
+- **GRPO-style optimization** with rubric-based and gold-alignment rewards
+- A **learnable skills library** based on MemeCLIP for selected classification tasks
+
+---
+
+## Main Results
+
+- **AiO-MMAgents** reaches average scores of **71.16%** on HatReD and **74.59%** on MET-Meme with strong backbone models
+- It outperforms few-shot CoT prompting by up to **13.2 points**
+- The distilled **AiO-MM** student model remains competitive while substantially reducing inference cost compared with large multi-agent pipelines
+
+### Performance comparison between zero-shot AiO-MMAgents and the distilled AiO-MM student
+
+![AiO-MM](./pic/AiO_LLaMAs.png)
+
+### Figurative language usage in multifaceted memes
+
 ![figurative_usage](./pic/figurative_usage.png)
 
 ---
-## Quick Start With AiO-Meme
 
-#### Download image files https://osf.io/yhekw/?view_only=8c430b4a05fc4667bdc9de124383f17e
-<summary>Run AiO-MemeAgents</summary>
+## Repository Naming Note
+
+The current paper uses the names **AiO-MM**, **AiO-MMAgents**, and **Multifacet-MM**.  
+Some repository folders or scripts may still use earlier project names such as **AiO-Meme**, **AiO-MemeAgents**, **AiO-LLaMAs**, or **Multifacet-Meme**. These refer to the same project lineage.
+
+---
+
+## Quick Start
+
+### 1. Prepare the data
+
+Download the sampled image files used by the released examples:
+
+`https://osf.io/yhekw/?view_only=8c430b4a05fc4667bdc9de124383f17e`
+
+### 2. Run AiO-MMAgents
 
 ```bash
-echo "Running AiO-MemeAgents on MET-Meme_sampled..."
-python -u runagent.py --model_name 'qwen2.5-vl-72b-instruct' --dataset_name 'MET-Meme_sampled' --mode all --exp_name whole_exp > ../log/MemeAgents_MET-Meme_qwen2.5-vl-72b-instruct.log 2>&1
+python -u runagent.py \
+  --model_name 'qwen2.5-vl-72b-instruct' \
+  --dataset_name 'MET-Meme_sampled' \
+  --mode all \
+  --exp_name whole_exp \
+  > ../log/MemeAgents_MET-Meme_qwen2.5-vl-72b-instruct.log 2>&1
 ```
 
-<summary>Run Manager Agent</summary>
+### 3. Run the Manager Agent for Human-AI annotation
 
 ```bash
-echo "Running Manager Agent on MET-Meme_sampled..."
-python -u runagent.py --model_name 'gpt-4o-mini' --dataset_name 'MET-Meme_sampled' --mode all --exp_name manager_exp > ../log/ManagerAgent_MET-Meme_gpt-4o-mini.log 2>&1
+python -u runagent.py \
+  --model_name 'gpt-4o-mini' \
+  --dataset_name 'MET-Meme_sampled' \
+  --mode all \
+  --exp_name manager_exp \
+  > ../log/ManagerAgent_MET-Meme_gpt-4o-mini.log 2>&1
 ```
 
-<summary>Instruct-tune Aio-LLaMAs</summary>
+### 4. Run Agentic Distillation
 
 ```bash
 bash ./Aio-LLaMAs/run_exp_bash_all.sh
 ```
 
-<summary>Ablation Study</summary>
+### 5. Run the ablation study
 
 ```bash
-echo "Running wo_figurative on HatReD_WOAH5_sampled..."
-python -u runagent.py --model_name 'qwen2.5-vl-72b-instruct' --dataset_name 'HatReD_WOAH5_sampled' --mode all --exp_name wo_figurative > ../log/ablation_wo_figurative_HatReD_WOAH5_qwen2.5-vl-72b-instruct_v2.log 2>&1 & disown
+python -u runagent.py \
+  --model_name 'qwen2.5-vl-72b-instruct' \
+  --dataset_name 'HatReD_WOAH5_sampled' \
+  --mode all \
+  --exp_name wo_figurative \
+  > ../log/ablation_wo_figurative_HatReD_WOAH5_qwen2.5-vl-72b-instruct_v2.log 2>&1
 ```
 
-<summary>Human Evaluation</summary>
+### 6. Run human evaluation
 
 ```bash
 bash ./human_eval/run_human_eval.sh
 ```
+
 ---
+
 ## Project Structure
 
 ### `Multifacet-Meme`
-The datasets used in our experiments include both preprocessed unlabled samples and instruction-tuning responses.
+Data resources used in this project, including sampled inputs, intermediate annotations, and instruction-tuning data derived from the Human-AI annotation pipeline.
 
 ### `AiO-MemeAgents`
-Zero-shot Multifaceted CMU use a multi-agent framework
+Implementation of the zero-shot multi-agent pipeline, including the Figurative Agent, Router, Experts Group, and Orchestrator.
 
 ### `AiO-LLaMAs`
-Agent distillation: fine-tuning and instruction tuning smaller LLMs to mimic manager-agent behavior.
+Training and inference code for the distilled student models, including reasoning SFT and agentic optimization.
 
-### Others
-- `human_eval`: 
-Customized human annotation interface and evaluation protocol.
+### `human_eval`
+Human verification and evaluation tools used for dataset quality control and independent assessment.
 
-- `prompt`
-Prompt templates and instructions for all agents and tasks.
+### `prompt`
+Prompt templates for AiO-MMAgents, the Manager Agent, and related baselines.
 
-- `llm_flask`
-Flask-based deployment for running local MLLMs in an API-ready environment.
+### `llm_flask`
+Flask-based serving utilities for locally hosted multimodal backbone models.
 
-- `utils`
+### `utils`
+General utilities for data processing, evaluation, and experiment management.
 
 ---
 
-## 📖 Citation
+## Citation
 
-> Coming soon — paper under submission.
+If you use this repository, please cite the current paper:
 
-
+```bibtex
+@misc{aio_mm_2026,
+  title={AiO-MM: Agentic Decomposition and Distillation for Multifaceted Multimodal Content Understanding},
+  author={Anonymous Author(s)},
+  note={Anonymous submission to NeurIPS 2026},
+  year={2026}
+}
+```
