@@ -161,8 +161,8 @@ If you use this repository, please cite the current paper:
 ```bibtex
 @misc{aio_mm_2026,
   title={AiO-MM: Agentic Decomposition and Distillation for Multifaceted Multimodal Content Understanding},
-  author={Anonymous Author(s)},
-  note={Anonymous submission to NeurIPS 2026},
-  year={2026}
+  author={Wang, Lei and West, M. and Rustamova, S. and Chen, Z. and Dragut, Eduard},
+  note={AAAI},
+  year={2027}
 }
 ```
