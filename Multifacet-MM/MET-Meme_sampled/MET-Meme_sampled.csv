@@ -1,0 +1,2251 @@
+file_name,text,sentiment category,sentiment degree,intention detection,offensiveness detection,metaphor occurrence,metaphor category,target domain,source domain,target modality,source modality,experiment
+image_ (1519).jpg,THE FACE YOU MAKE WHEN YOU MEET HER EX,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3992).jpg,These Pics Of Mr. Bean Photoshopped Into Pop Culture Moments Are Hysterical Troll-ery,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3725).jpg,Hurricane Harvey,1(happiness),2(moderately),3(entertaining),0(non-offensive),1,complementary,hurricane,Harvey,complementary,complementary,v1
+image_ (3988).jpg,"YOUR FACE 
+WHEN THERES A SUBSTITUTE IN MATH CLASS",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (188).jpg,"MY PARENTS DURING A LECTURE
+MY MOM MY DAD",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,parents,lions,text,image,v1
+image_ (1962).jpg,When moms see minon memes on facebook,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1114).jpg,"When I dance,I look like this.",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1879).jpg,HEY VICKY YOU NEED A NEW IPHONE!,1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (354).jpg,"THE NEW APPLE WATCH
+SEEMS LEGIT.",1(happiness),2(moderately),4(offensive),1(slightly),1,complementary,watch,apple,complementary,complementary,v1
+image_ (2917).jpg,"I REFUSE TO ANSWER THAT ON THE GROUNDS OF,""I DON'T WANT TO""",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (2234).jpg,"WHEN YOU LOOSE YOUR PHONE FOR A WEEK
+AND YOU FIND IT
+Memes",1(happiness),2(moderately),2(expressive),1(slightly),1,complementary,memes;you,an oxygen tank;sad frog,text,image,v1
+image_ (3868).jpg,CRIMEA RIVER,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (99).jpg,"KNOWLEDGE IS POWER
+WHEN I ANSWER A QUESTION RIGHT ON JEOPARDY,BECAUSE 
+ IT WAS IN A BOOK I'M READING",1(happiness),3(very),5(other),0(non-offensive),1,text dominant,power,knowledge,text,text,v1
+image_ (1637).jpg,"THE CAROLINA PANTHERS ARE GOING UNDEFEATED
+Steve Harvey Be Like..
+",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3784).jpg,"BEST FRIEND DOESN'T LIKE LORD OF THE RINGS?
+LORD OF THE RINGS MARATHON",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2860).jpg,I once had a Lizard and a Fish as pets..,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2637).jpg,"DON'T WORRY 
+I'M FROM TECH SUPPORT",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1588).jpg,FOR YEARS I THOUGHT MOANING MYRTLE WAS PLAYED BY DANIEL RADCLFFE IN A WIG,1(happiness),3(very),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (3369).jpg,ONCE FARTED,1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2771).jpg,THIS NEW X-MEN MOVIE LOOKS DOPE BUT WHO'S DONNA BE THE VILLAIN?,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1250).jpg,My niece fell asleep looking like Dr. Evil.,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3635).jpg,"Leonardo DiCaprio bald is basically just Jack Nicholson
+Never seen anything so true...everything coming full circle fam",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1678).jpg,"Yeah, Hillary definitely seems healthy!",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3532).jpg,COLONIZE A QUARTER OF THE WORLD COMPLAIN ABOUT IMMIGRANTS,1(happiness),3(very),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1970).jpg,"IF YOU THINK PATIENCE IS A VIRTUE,TRY SURFING THE NET WITHOUT HIGH SPEED INTERNET.",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,text dominant,virtue,patience,text,text,v1
+image_ (241).jpg,"Mc listcning to the ame playlist for the nd time is three days
+My fa",1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,me,Spongebob squarepants,text,image,v1
+image_ (1347).jpg,"Girl bestie with her friends  
+RenyaRagavi  
+With her boy frnd",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (266).jpg,,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,image dominant,human,orange,image,image,v1
+image_ (1465).jpg,"WHEN WE SEND MESSAGE TO GIRL FRIEND!
+THPIUFEED MEME
+WHEN SHE REPLY AT THE MOMENT!THAT MOMENT WILL BE BEST FOR MOST OF THEM!
+That moment will be vera lvl!Not for be becoz i'm single!#Thaufeeq",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1069).jpg,DONT MIND ME I R A PRETTY CLOUD,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,cloud,cat,text,image,v1
+image_ (43).jpg,"Couldn't think of a cake day meme,so enjoy banana ducks
+That's a cute duck!",1(happiness),2(moderately),2(expressive),0(non-offensive),1,image dominant,duck,banana,complementary,complementary,v1
+image_ (3985).jpg,Kobe Mr. Bean Bryant! Credit: BasketballPics,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,Kobe,Mr.Bean,complementary,complementary,v1
+image_ (2082).jpg,"WHAT IF I TOLD YOU 
+YOU CAN LIKE MARVEL AND DC AT THE SAME TIME",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2810).jpg,HATERS GONNA HATE,1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (340).jpg,LOVE IS AN OPEN DOOR,1(happiness),1(slightly),2(expressive),0(non-offensive),1,text dominant,door,love,text,text,v1
+image_ (3720).jpg,"PSYCH,YOU ARE THE FATHER",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3953).jpg,THIS IS THE LAST TIME I DROP ACID WITH SALVADOR DALI.,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1385).jpg,"You kissed a guy? 
+In my defense, it was dark  and he was a  very pretty guy.
+FRIENDS(T V Show)",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2336).jpg,"Guy: You are absolutely glowing! When are you due?
+Woman: The doctor says I can expect to have the heart attack any day now.",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1406).jpg,Joe pays homage to Gene Wilder in the best way.,1(happiness),3(very),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3410).jpg,"knock Knock 
+Who's there 
+Mat 
+Mat who?
+Martin luther black...Malcom x black...marcus Garvey,black",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3918).jpg,STEPPED ON LAND MINE,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3372).jpg,"TELL ME SOMETHING INTERESTING ABOUT YOURSELD
+TO WIN A CARD READING",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (2789).jpg,"WE'RE DEFENDING FREEDOM OF SPEECH
+BY CENSORING ONLY
+THOSE WHO DISAGREE WITH US",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (28).jpg,"THIS GUINEA PIG IS A TIGER
+YOUR ARGUMENT IS INVALID",1(happiness),1(slightly),1(interactive),0(non-offensive),1,complementary,tiger,pig,complementary,complementary,v1
+image_ (1085).jpg,SO BEAUTIFUL,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (303).jpg,STORY TIME,1(happiness),3(very),2(expressive),0(non-offensive),1,complementary,rainbow,story time,text,image,v1
+image_ (1982).jpg,Me?Mature??!Ha!I STILL LAUGH AT STARVING African children,1(happiness),3(very),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (966).jpg,"AND THE SUPERBOWL WINNERS ARE........
+THE BUFFALO BILLS!!!!!",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3103).jpg,AND THE TRUTH SHALL SET YOU FREE!!!,1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3221).jpg,"WHAT IF ALL THE KIM JONG UN MEMES
+ARE ACTUALLY NEW US PROPAGANDA",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1388).jpg,When you were a dead meme but  now you're actually dead,1(happiness),2(moderately),4(offensive),1(slightly),0,,,,,,v1
+image_ (3731).jpg,"SURE, SHE'S DIRTY
+BUT IDIOTS AND DEAD PEOPLE WILL STILL VOTE FOR HER.",1(happiness),1(slightly),4(offensive),2(moderately),0,,,,,,v1
+image_ (3714).jpg,"I liked the basilish
+whenit was underground
+ROONIL WAZLIB",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1552).jpg,"TO ME,YOU ARE PERTECT",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2619).jpg,"VACATION FOR A WEEK
+LOST NO FOLLOWERS",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (226).jpg,"DUDE,LOOK...
+I'M FLOWERS",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,flower,dog,complementary,image,v1
+image_ (1116).jpg,"Chandler
+Trolling on someone elss's account BEFORE IT WAS COOL.",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2475).jpg,"PUT SOME ICE ON IT
+IF YOU DON'T HAVE ICE.USE A PUDDING POP.",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3958).jpg,"You have to expect things of yourself before you can do them.
+-Michael Jordan",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3730).jpg,"I'M SAYING THAT WHEN THE SECRETARY OF STATE DOED IT
+IT'S NOT ILLEGAL",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (641).jpg,MY VISION IS EGGCELLENT,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,image dominant,egg,eyes,image,complementary,v1
+image_ (2211).jpg,"MY MOM WAKES ME UP WHEN I SLEEP PAST THE ALARM
+MY BRAIN DEVELOPED A SKILL OF SLEEP TALKING, MAKING HER BELIEVE IM AWAKE",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2542).jpg,When you are one of the kids who see Peter shoot web at school so you know that he's Spiderman,1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (130).jpg,"MEMERS
+TIK-TOKERS",1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,Tik-Tokers;MEMERS,wolf;rabbit,text,image,v1
+image_ (2141).jpg,"BUSINESS OWNERS WATCH OUT FOR THE SHARKS
+SEE FOCUSSED PUBLICATIONS FOR SOME GREAT DEALS&ROI",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2873).jpg,"my crystal ball is telling me that ur a faggot
+Hatsie",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3886).jpg,"I WILL DESTROP AMERICA!
+I ALREADY DID!",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (1784).jpg,"Someone with a crush on me: *exists*
+Me:Are you real?
+We still making Jim Carrey memes?",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (999).jpg,"DISMISSES THE BIG BANG THEORY AS PARTICLES CAN'T COME FROM NOTHING
+NEVER QUESTIONS WHERE GOD CAME FROM",1(happiness),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (2725).jpg,new Tom and Jerry template,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (707).jpg,"Fact:
+Marriage may be made in Heaven, but the Maintenance Charges must be paid on Earth!",1(happiness),1(slightly),4(offensive),1(slightly),1,text dominant,heaven,marriage,text,text,v1
+image_ (1617).jpg,Queen Elizabeth dresses like she's about to go to prom with Steve Harvey,1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1740).jpg,"""My son was upset about his graze, so I turned him into his hero.""",1(happiness),1(slightly),4(offensive),1(slightly),1,image dominant,Nazi,kid,complementary,image,v1
+image_ (1957).jpg,"If i manage to Survive the rest of the week, I would like my straight jacket in hot pink & my helmet to sparkle.",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1437).jpg,"I DON'T HAVE A GIRLFRIEND  
+BUT I DO KNOW A WOMAN WHO'D BE  
+REALLY MAD IF SHE HEARD ME SAY THAT",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3905).jpg,"YES, I'M UNCOVERED ON THE FLIGHT DECK WITH MY HANDS IN MY POCKETS
+NO, THERE'S NOTHING YOU CAN DO ABOUT IT.",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1173).jpg,"WHEN THE DEBATE MEMES
+ARE FUNNY
+
+BUT YOU REALIZE THIS IS THE STATE OF OUR COUNTRY
+We really shouldn't be laughing about the #Presidential
+#Debate lol.",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (885).jpg,"So True
+FALL IN LOVE WITH THE PERSON WHO ENJOYS YOUR MADNESS.
+NOT AN IDIOT WHO FORCES YOU TO BE NORMAL.
+",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (2152).jpg,going to see Finding Nemo vs.going to see Finding Dory,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (31).jpg,"I'M NOT A GUINEA PIG,I'M A CAR
+I GO BOOM BOOM BOOM",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,car,guniea pig,complementary,image,v1
+image_ (3002).jpg,Same energy,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1479).jpg,HOW DOES YOUR HEADPHONE'S CORD GET TANGLED IN YOUR POCKET?ALIENS.,1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1186).jpg,"DailyGeekFacts
+Deadpool once formed a team with alternate versions of himself.The team consisted of Headpool,Lady Deadpool,Kid Deadpool,and Dogpool",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2711).jpg,"TEST IS POSTPONED FOR A WEEK
+YOU
+12 HOURS OF STUDYING",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,you;12 hours of studying;test is postponed,cat;tail;telescope,text,image,v1
+image_ (1321).jpg,"Feminist Memes and their
+Consciousness Raising Abilities for Intersectionality",1(happiness),1(slightly),4(offensive),2(moderately),0,,,,,,v1
+image_ (2881).jpg,"I DON'T USUALLY TRUST A POLITICIAN.
+BUT WHEN I DO,IT'S RODRIGO DUTERTE.",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3981).jpg,"YOU LYING 
+LET ME",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1179).jpg,"Blonde Bros need to chill!
+AvengerMemes
+~Deadpool",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (332).jpg,"THE OCEAN IS TECHNICALLY A SOUP
+IT HAS WATER,VEGGIES AND MEAT",1(happiness),2(moderately),3(entertaining),0(non-offensive),1,text dominant,soup,ocean,text,text,v1
+image_ (284).jpg,"Tim-I need snack
+What's to Eat.Hummm?",1(happiness),2(moderately),4(offensive),1(slightly),1,image dominant,human,vegetables,image,image,v1
+image_ (911).jpg,Mr.Bean and Teddy Bear is still a better relationship than most of couples have these days.,1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (396).jpg,"MY REACTION
+When the teacher makes me stand outside the classroom",1(happiness),2(moderately),2(expressive),0(non-offensive),1,complementary,me,man,text,image,v1
+image_ (1150).jpg,"CALL ME OLD FASHIONED,
+BUT I STILL WANT A GUY
+TO ASK MY DAD FOR HIS
+PERMISSION.
+
+Cuten' Country",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2280).jpg,JUST DO IT.,1(happiness),1(slightly),4(offensive),0(non-offensive),1,complementary,crowd,nike,image,complementary,v1
+image_ (1547).jpg,"I SEE YOU TRYING TO PUT ME ON THE FRIENDZONE
+NOT ME B1TCH I GOT MEMES",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2978).jpg,HERE COMES ANOTHER LOTR MEME,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2387).jpg,"When Rahul Ganhi's Prabhas act wins accolades,Varrier wink act dumped him",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1282).jpg,"Your real accent comes out when you're drunk-The more alcohol you consume, the harder it becomes for the brain to control the way you pronounce words.",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (974).jpg,"I HEAR YOU JUST TOOK A VACATION
+PLEASE COMPLAIN SOME MORE ABOUT HOW YOU CAN'T PAY YOUR BILLS",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (204).jpg,"SEDUCTION IS AN ILLUSION
+Image tagged in seductive mickey mouse-Imgflip",1(happiness),2(moderately),4(offensive),0(non-offensive),1,text dominant,illusion,seduction,text,text,v1
+image_ (185).jpg,"I'm a Lion
+Yes,yes",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,lion,cat,complementary,image,v1
+image_ (1983).jpg,We all have that one friend who needs to learn how to whisper.,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1967).jpg,I got expelled from school in pajama day.It's not my fault I sleep naked.,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (233).jpg,"No ,you can't see me . iam a ghost",1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,ghost,dog,text,image,v1
+image_ (175).jpg,Alcohol is the anesthesia by which we endure the operation of life.,1(happiness),1(slightly),2(expressive),0(non-offensive),1,text dominant,anesthesia,alcohol,text,text,v1
+image_ (2898).jpg,"ending sexism
+sweden
+people still using this meme in 2018",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,sweden;ending sexism;people still use this meme,man;woman;woman,text,image,v1
+image_ (364).jpg,"they told me i could be anything...
+so I became a tank",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,tank,turtle,text,image,v1
+image_ (357).jpg,"Apple watch
+15 Apple Memes For All The iHaters-Memebose-Funny Memes",1(happiness),1(slightly),4(offensive),1(slightly),1,complementary,watch,apple,complementary,complementary,v1
+image_ (2710).jpg,"WHAT WAS JACK YELLING IN THIS SCENCE FROM TITANIC?
+WRONG ANSWERS ONLY",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3950).jpg,I'M NOT GONNA LIE KID THERE WAS NEVER ANY CANDY,1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3912).jpg,IF I CAN'T FINISH THIS FAME OF SUDOKU I WILL DECLARE WAR ON SOUTH KOREA,1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (113).jpg,"1 AM
+1:59 AM
+2 AM",1(happiness),2(moderately),2(expressive),0(non-offensive),1,complementary,1:59AM;2AM;1AM,man;woman;woman,text,image,v1
+image_ (1318).jpg,"Hey Girl,
+don't crash the border - crush the patriarchy",1(happiness),2(moderately),1(interactive),1(slightly),0,,,,,,v1
+image_ (2795).jpg,"MY DAD SAYS YOU'RE SPYING ON US
+HE'S NOT YOUR DAD",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3359).jpg,"""I CARE ABOUT THE UNFORTUNATE""
+LAUGHS AT BAD LUCK BRIAN MEMES",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3660).jpg,When a random person makes a Friends reference,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2427).jpg,"IM EATING SKITTLES
+WANNA TASTE THE RAINBO?",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2726).jpg,"Reddit when they found another tom & jerry meme
+T-Gay
+",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (940).jpg,"Why do you want this job?
+I've always been passionate about not starving to death",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3890).jpg,DEAR LIBERALS IMPEACH THIS,1(happiness),1(slightly),2(expressive),1(slightly),0,,,,,,v1
+image_ (1699).jpg,"when boys give you cute nicknames
+""...CROOKED HILLARY""
+Sent in by supporters at Rambunctious Reptilian Meme Museum.",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2394).jpg,"#PAPPUSODUFFER
+HE WENT TO A DENTIST FOR A BLUGETOOTH",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (1722).jpg,I'M OFF TO MY BUNKER.BYE FOR NOW!,1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1054).jpg,"COMICAL CAT MEMES
+FOR YOUR ENTERTAINMENT",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2850).jpg,"Chuck's Gmail account
+gmail@chucknorris.com",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (240).jpg,"SWEAT
+ME
+VICTORY ROYALE",1(happiness),1(slightly),4(offensive),1(slightly),1,complementary,me;sweat,man;train,text,image,v1
+image_ (1293).jpg,"RAPE CULTURE
+IT'S WHAT EVERY OXYMORONIC FEMINIST IS WEARING THIS YEAR
+",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (250).jpg,,1(happiness),1(slightly),4(offensive),1(slightly),1,image dominant,frog,Donald Trump,image,image,v1
+image_ (2170).jpg,"AND THEN SHE SAID
+I WROTE IT MYSELF",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1283).jpg,When your grandma gets drunk,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,cans,porcelain,image,image,v1
+image_ (34).jpg,duckroll,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,image dominant,car,duck,image,image,v1
+image_ (2006).jpg,"FEMINIST.YOU KEEP USING THAT WORD
+I DO NOT THINK IT MEANS WHAT YOU THINK IT MEANS",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1371).jpg,If you have  Crazy Friends  you have everything,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2617).jpg,"MOM WALKS IN WITHOUT KNOCKING WHILE WATCHING INTERNET PORN
+ALREADY HAD FACEBOOK TAB OPEN AND CHROME DIDN'T FREEZE",1(happiness),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (1060).jpg,"HI,WE UNDERSTAND YOU ARE 40",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3517).jpg,"GOING THROUGH MY OLD MEMES THAT I HAVEN'T SEEN FOR A WHILE
+ACTUALLY LAUGHING AT SOME I FORGOT I MADE",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (916).jpg,"WHO... ARE YOU?
+I AM YOU, BUT STRONGER...",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2589).jpg,"""Remembering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason not to follow your heart.""
+STEVE JOBS, CEO OF APPLE",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3150).jpg,"In conclusion, the Lisa Simpson meme is old and is time for it to be replaced by Teaching Spider Man",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3100).jpg,"Steve Jobs?
+Maybe my unemployed grandson can get one!",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2200).jpg,"Wow! A degree from Harvard and a degree from Princeton, in One room. Michelle Obama has them Both. ",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3422).jpg,"""THISE WHO KNOW DO NOT TALK.THOSE WHO TALK DO NOT KNOW.
+STOP TALKING,MEDITATE IN SILENCE,BLUNT YOUR SHARPNESS,RELEASE YOUR WORRIES,HARMONIZE YOUR INNER LIGHT,AND BECOME ONE WITH THE DUST""-DEADPOOL",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1884).jpg,"ENGLAND CRICKETER LIAM THOMAS CONTINUES FIELDING AFTER LOSING ARTIFICIAL LEG
+Respect!",2(love),3(very),2(expressive),2(moderately),0,,,,,,v1
+image_ (3145).jpg,"NEVER TELL ANYONE OUTSIDE THE FAMILY WHAT YOU ARE THINKING AGAIN
+Don Corleone
+THE GODFATHER",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2588).jpg,"Clever marketing disguised as innovation
+Child labour and factory suicides
+Everyone
+Steve Jobs",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,clever marketing disguised as innovation;Steve Jobs;everyone;child labor and factory suicides,falls;man;man;cascade,text,image,v1
+image_ (3087).jpg,"HIJACKERS SQUAWK 7500
+WHEN CHUCK NORRIS IS ON BOARD",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1815).jpg,"""When I die, my money is not gonna come with me. My movies will live on for people to judge what I was as a person. I just want to stay curious and keep smiling like the Joker.-Hearh Ledger
+Heath Ledger RIP April 4 1979- January 22 2008(28 years old) ",2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (464).jpg,"Thick Thighs
+Is A Hell Of A Drug",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,a hell of drug,thick thighs,text,complementary,v1
+image_ (1138).jpg,I THREW A GRENADE AND KILLED 50 PEOPLE,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3471).jpg,MAXIMUM EFFORT,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3621).jpg,WHEN ITS CHIRSTMAS MORNING AND DAD SAYS THE CATTLE NEED TO BE FED BEFORE YOU CAN OPEN PRESENTS.,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3944).jpg,"""I RESPECT YOU. YOU ARE AN EXCELLENT ATTORNEY AND A VALUABLE MEMBER OF THIS FIRM.""",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (986).jpg,"This is Bill
+Bill starts to work out.
+Bill wants to be muscularand and carved.
+But Bill doesn't upload selfies of him working out, and certainlu doesn't write shit like ""no pain, no gain"".
+Bill is smart.
+Be like Bill.",2(love),1(slightly),1(interactive),1(slightly),0,,,,,,v1
+image_ (853).jpg,FOREVER AWESOME,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (578).jpg,"are you the moon？
+bc u light up my world in the darkest time<3",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,moon,you,complementary,text,v1
+image_ (584).jpg,"Books are lighthouses erected in the great sea of time.
+James Russel Lowell
+",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,lighthouses,books,text,text,v1
+image_ (3148).jpg,"Russo Brothers say the Avengers 4 Title was said in a previous Marvel Movie
+That up there, that's the endgame. How were you guys planning on beating that?
+",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2976).jpg,"FOR EACH YEAR YOU GET MORE AWESOME 
+HAPPY BIRTHDAY",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3623).jpg,WHEN YOU SHOULD HAVE BEEN A COEBOY,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (789).jpg,TROUBLE DOESN'T LAST FOREVER,2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,trouble,wall,text,image,v1
+image_ (3136).jpg,"Sometimes you just gotta burst out and sing"" I'm Sexy and I Know It!""",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2572).jpg,"EACH SPORT HAS IT'S GREATEST 
+BUT HE WAS SPORTS' GREATEST
+RIP MUHAMMAD ALI",2(love),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (89).jpg,"My knowledge about math
+My knowledge about Meryl Streep ",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,knowledge,book,text,image,v1
+image_ (424).jpg,"There is no cloud
+It's just someone else's computer",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,storage,cloud,text,complementary,v1
+image_ (3701).jpg,"YOU:[switches to private browsing]
+BRAN STARK:
+",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1544).jpg,THE REAL BEST MAN ALWAYS GOT YOUR BACK IF SOMEONE TRY TO OBJECT OR RUIN YOUR WEDDING,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (863).jpg,"IT'S YOUR BIRTHDAY...
+OR ANNUAL DECLARATION OF BEING AWESOME!
+",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1569).jpg,"Best Collection of Harry Potter Memes,Funny Memes&NSFW
+HAPPY POTTER",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1238).jpg,.................RIGHT.,2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3334).jpg,"""Time  is a precious thing.Never waste it.",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2396).jpg,"Rahul Gandhi these days-We don't need Rafael,we have Sania.",2(love),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2201).jpg,"SO MANY OBAMA MEMES?
+NOT BAD",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (955).jpg,"Bill is on the Internet.
+Billsees something that offends him.
+Bill moves on.
+Bill is smart.
+Be like Bill.
+",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (2501).jpg,HARVEY SPECTER,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1538).jpg,"ME AT THE BEGINNING OF MY SHIFT
+ME AT THE END OF MY SHIFT",2(love),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (2571).jpg,"Your brain 
+Your brain on drugs
+Don't Do Drugs",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1129).jpg,CHUCK NORRIS CAN MAKE A FIRE BY RUBBING TWO ICE CUBES TOGETHER,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3239).jpg,"sometimes i wonder
+what did my human do to deserve me?",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (662).jpg,"Life is a journey.
+Slow down and enjoy the ride.
+Notice the small things.",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,journey,life,text,text,v1
+image_ (843).jpg,MAY YOUR SECOND CHILD BE A MASCULINE CHILD,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (719).jpg,ME ALL DAY ME AT NIGHT,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,me,cat,text,image,v1
+image_ (900).jpg,"IS YOUR BODY FROM MCDONALDS?
+BECAUSE I'M LOVING IT",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (543).jpg,"A British Bee
+A US Bee
+A real funny",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,USB,US bee,image,text,v1
+image_ (1136).jpg,"WHEN THE HULK GETS REALLY ANGRY HE TURNS INTO CHUCK NORRIS 13:46
+100 Most Hilarious Chuck Norris Memes Ever",2(love),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (468).jpg,"PATIENCE IS A VIRTUE
+ BUT TIME IS OF THE ESSENCE",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,essence,time,text,text,v1
+image_ (2743).jpg,"""I mean,part of the beauty of me is that I'm very rich.""",2(love),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (1178).jpg,"THIS IS
+HAPPENING
+BABY.
+FOR
+REAL.
+
+DEADPOOL
+
+ONLY GUY INSANE ENOUGH TO TROLL THANOS",2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (462).jpg,"COCAINE...
+IS A HELL OF A DRUG",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,a hell of drug,cocaine,text,text,v1
+image_ (151).jpg,"THEY TOLD ME I COULD BE ANYTHING
+SO I BECAME A SHEEP",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,sheep,cat,complementary,image,v1
+image_ (1010).jpg,"STILL A BETTER LOVE STORY
+THAN TWILIGHT",2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (404).jpg,COCAINE,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,cocaine,rainbow,text,image,v1
+image_ (609).jpg,BEWARE OF WOLVES IN SHEEP'S CLOTHING...,2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,sheep,wolf,complementary,complementary,v1
+image_ (675).jpg,"BATTERY LOW
+NEED MORE TEA",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,electricity,tea,complementary,text,v1
+image_ (545).jpg,"HAP BEE
+MOTHER'S DAY!",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,bee,dog,complementary,image,v1
+image_ (666).jpg,"Coffee
+a liquid hug for your brain",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,hug,coffee,complementary,complementary,v1
+image_ (270).jpg,"2 servings of fruit...
+1serving of cute",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,food,cat,complementary,image,v1
+image_ (2263).jpg,"THANK YOU
+GLAD TO SEE SOMEONE WITH A LITTLE CIVIL DECENCY",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (501).jpg,"IizSandmich.
+Please apply Tunafish",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,sandwich,cat,text,image,v1
+image_ (1137).jpg,WHEN THERE'S A METEOR SHOWER CHUCK NORRIS GRABS A BAR OF SOAP,2(love),3(very),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3445).jpg,"Leonardo DiCaprio remembering the time he won Oscar for The Revenant:
+Remember those DiCaprio-Oscar memes?
+IG:Instagram.com/thebestmovielinesofficial",2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (663).jpg,COFFEE IS MY FAVORITE CO-WORKER,2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,co-worker,coffee,text,text,v1
+image_ (2143).jpg,"i will call him Squishy
+&he shall be mine&he shall be my squishy",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (91).jpg,MY KNOWLEDGE OF HTTYD,2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,knowledge,book,text,image,v1
+image_ (1554).jpg,"""I have a son.You have a daughter.We'll join our houses""",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3079).jpg,"my fave part of ""the godfather"" is when his mustache turns into a tree",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,tree,mustache,text,complementary,v1
+image_ (2274).jpg,TRUMP AND PUTIN LIKE ASHFORD AND SIMPSON,2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,rock,relationship,text,text,v1
+image_ (11).jpg,INVISIBLE SHOPPING CART,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,cart,air,text,image,v1
+image_ (792).jpg,,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,heart,wall,text,image,v1
+image_ (1141).jpg,KILLS 50 PEOPLE WITH GUN THEN STARTS FIRING,2(love),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3511).jpg,"OF COURSE IT'S OKAY TO SAY HELLO TO A WOMAN
+BUT MAYBE,IF YOU SAY ""HEY BABY,GIVE ME A SMILE"" TO A COMPLETE STRANGER,YOU'RE KIND OF A DOUCHE BAG.",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (989).jpg,"Bill is a petrolhead.
+Bill sees a car that;s not from his favourite brand.
+Bill doesn't call it fecal matter.
+Bill is smart.
+Be like Bill.",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3196).jpg,OUR SELF WORTH DETERMINES OUR NET WORTH.,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (734).jpg,"LOW BATTERY
+CHARGE WITH A HUG",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,battery,hug,complementary,text,v1
+image_ (1482).jpg,THE FIRST OF US TO GO TO HEAVEN WILL HELP THE OTHER CLIMB UP.BLESSED PIER GIORGIO FRASSATI,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,heaven,mountain,text,image,v1
+image_ (727).jpg,"YOU ARE MY SUNSHINE, MY ONLY
+IT'S RAINING...",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,sunshine,you,text,text,v1
+image_ (2566).jpg,HOW KOBE SEES DWIGHT,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,doll,Dwight,image,text,v1
+image_ (621).jpg,"my heart
+ your smile",2(love),2(moderately),2(expressive),0(non-offensive),1,complementary,my heart;your smile,house;bus,text,image,v1
+image_ (968).jpg,"This is Bill.
+Bill goes on a vacation.
+Bill doesn't post every single picture he takes at every damn point, instead he captures all the moments for himself.
+Bill is smart.
+Be like Bill.
+DUBAI OMG XOXO",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (772).jpg,Union is strength,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,strength,union,complementary,complementary,v1
+image_ (1537).jpg,"FRIDAY NIGHT
+MONDAY MORNING",2(love),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (3043).jpg,He looks like Liam Payne and Zayn Malik combined omg,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (96).jpg,"my knowledge of serial killers
+my knowledge of math",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,knowledge,book,text,image,v1
+image_ (1640).jpg,MATT HARVEY'S FASTBALL GONNA GET YOU PREGNANT,2(love),2(moderately),2(expressive),0(non-offensive),1,text dominant,genital,fastball,text,text,v1
+image_ (268).jpg,YOU ARE THE AOOLE OF MY EYE,2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,treasure,apple,text,text,v1
+image_ (1117).jpg,"JAN-ICE
+JAN-ICE
+JAN-ICE
+Don't you know it yet?YOU LOVE ME CHANDLER BING.You seek me out.Something deep inside of you calls out to me like a foghorn",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3509).jpg,I DID NOT HAVE TEXTUAL RELATIONS WITH THAT SERVER!,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2021).jpg,"BECAUSE WOMEN MAKE UP 75% OF ALL TEACHERS, ANY CRITICISM OF THAT PROFESSION IS NOW MISOGYNY
+EASY FIX!
+MALE QUOTAS
+END SEXISM IN THE HIRING SCHEME THAT MADE IT 75% FEMALE IN THE FIRST PLACE",3(anger),3(very),4(offensive),3(very),0,,,,,,v1
+image_ (1244).jpg,IT'S GOING TO BE CALLED SPACE FORCE AND IT'S GOING TO HAVE LASER BEAMS AND SHIT!,3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (2428).jpg,"When ur at work and a customer starts yelling at u but u can't do anything because""the customers always right""",3(anger),1(slightly),3(entertaining),0(non-offensive),1,complementary,you;customers,sea lion;sea lions,text,image,v1
+image_ (1328).jpg,"WHEN U DECIDE TO ATTEND A LOCAL ""LGBTQIAWTF"" EVENT AGAINST YR BETTER JUDGEMENT +A HETEROSEXUAL ""AGENDER""MAN REFERS TO YOU AS ""QUEER"" AFTER YOU SAY'RE A LESBIAN,
+SO YOU LOSE IT AND SAY YOU RE A WOMANBORNWOMAN/RADICAL FEMINIST/FEMALE SEPARATIST/GENDER ATHEIST
+WHEN SOMEONE ASKS FOR UR PRONOUNS",3(anger),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (3272).jpg,"THIS MOMENT
+When someone says he doesn't like The Joker",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3336).jpg,"THEY TOOK MY SQUEEZEN ARM...
+WHY MY SQUEEZIN ARM!!",3(anger),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1438).jpg,"MY GIRLFRIEND WANTED A  CAT.
+I DIDN'T WANT A CAT 。SO WE COMPRIMISED AND GOT A CAT. 
+I'M MAD AT YOU AND I'M GONNA BE VERY SPECIFIC IN TELLING YOU WHY
+SAID NO GIRLFRIEND EVER",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3814).jpg,"IT BREAKS MY HEART
+TO SAY IT,BUT...",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3659).jpg,FEMINISM BY DEFINITION IS THE BELIEF THAT MEN AND WOMEN SHOULD HAVE EQUAL RIGHTS,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3554).jpg,"WHO DID THIS
+Kill me plz",3(anger),1(slightly),4(offensive),2(moderately),0,,,,,,v1
+image_ (1370).jpg,I GOT NOSE FRIENDS,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2837).jpg,"WHY YOU NO DATE GAMER GUT?!
+CHAD ONLY BREAK YOUR HEATER AND CHEAT ON YOU WITH LISA. YOU ARE TEARING ME APART STACY!!",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2749).jpg,NO WIFI PASSWORD FOR ISIS!!!,3(anger),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (3395).jpg,"I DON'T ALWAYS CALL OUT LYING BITCHES,BUT I MEAN,WE'RE TALKING ABOUT FUCKING HILLARY CLITON HERE!",3(anger),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (1935).jpg,Great grandmother has been accidentally praying to a Lord of the Ring figurine for years,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1745).jpg,Where the hell is my goddamn 'Veggie Lovers' pizza?!,3(anger),2(moderately),2(expressive),1(slightly),0,,,,,,v1
+image_ (234).jpg,"FUCK IT
+I'M A FLOWER
+LIKE|SHARE|TAG",3(anger),1(slightly),3(entertaining),1(slightly),1,complementary,flower,dog,text,image,v1
+image_ (1407).jpg,"Gene Wilder  
+"" The Man Who Would Murder Death"" 
+LeftHouse Recordings 020",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3687).jpg,"U ASK ME TO ALLOW TO FIX YOUR FUCKUP
+BUT YOU DON'T ASK WITH RESPECT.YOU DON'T OFFER FRIENDSHIP.YOU DON'T EVEN THINK TO CALL ME ""SENSEI.""",3(anger),1(slightly),2(expressive),1(slightly),0,,,,,,v1
+image_ (3315).jpg,SUBARU OWNERS CAN'T DRIVE BECAUSE THEY ARE DEVOILD OF ALL MECHANICAL ABILITY,3(anger),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (2005).jpg,"I'M NOT SEXIST.SEXISM IS WRONG
+AND BEING WRONG IS FOR WOMEN",3(anger),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (141).jpg,"BAN SYMBOLS OF HATE AND INTOLERANCE.
+DEMOCRATS HAVE ABORTED 60 MILLION OF THEIR OWN VOTERS.
+Democcrat donkey - Imgflip",3(anger),1(slightly),4(offensive),3(very),1,complementary,democrat,donkey,text,image,v1
+image_ (3278).jpg,"AVENGERS:ENDGAME Will Likely Stick With 3-Hour Runtime After Highly Positive Test-Screening Reactions
+Some people need bathroom breaks.But not us.",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3689).jpg,"""Remember this my nephew,people run in packs because they don't feel safe alone.I run alone because I don't feel safe in packs."" 
+-The God father",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2016).jpg,"Ghostbusters 2016:""Misogyny and sexism are what caused the movie to fail.No one wants a female lead hero movie.""
+Wonder Woman 2017:
+Box Office:'Wonder Woman' Holding Better Than Any Superhero Movie in 15 Years",3(anger),1(slightly),5(other),0(non-offensive),0,,,,,,v1
+image_ (847).jpg,"SANTA PUT ME ON THE NAUGHTY LIST
+YOU PUT THAT FAT BASTARD ON THE HIT LIST
+SHUT UP I DIDN'T PUT YOU
+MOTHERFUCKING DUMBASS",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3427).jpg,"MOM UNDERSTANDING TECHNOLOGY?
+WHAT YEAR IS IT??",3(anger),3(very),4(offensive),1(slightly),0,,,,,,v1
+image_ (1466).jpg,when your boo is busy but you want all their attention but u lowkey understand so u just have to wait,3(anger),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,woman,text,image,v1
+image_ (3337).jpg,LOOKING FOR A FUCK TO GIVE WHEN YOUR FRIEND SAYS SHE PAYS SOOO MUCH TAX,3(anger),1(slightly),2(expressive),1(slightly),0,,,,,,v1
+image_ (1825).jpg,"WE HATE TRUMP BECAUSE HE IS RACIST 
+YOU HATE OBAMA BECAUSE YOU ARE RACIST
+NOPE!
+You Hate Trump Because He Says Things That Hurt Your Feelings And Shatter Your Delusions. We Hated Obama Because He Was One Of You!",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2874).jpg,"Bend the knee. No.
+Bend the knee.No.
+Bend the knee,Bitch.",3(anger),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (2486).jpg,"""THE ONLY TIME""SUCESS""COME BEFORE""WORK""IS IN THE DICTIONARY.""",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (1338).jpg,At least I have my dignity!,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (670).jpg,"ME
+2020",3(anger),1(slightly),4(offensive),1(slightly),1,complementary,me;22,man;woman,text,image,v1
+image_ (3480).jpg,"What Are You Saying?
+I Was Making Coffee and I Ran Out of milk
+YOU'RE THE MILK THEIF!
+Leonard said I was crazy, but I knew that container felt lighter!",3(anger),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1006).jpg,"You know what they say.Revenge is a dish best served nude!—Sheldon Cooper
+THE BIG BANG THEORY|Thursdays 8/7c CBS",3(anger),1(slightly),1(interactive),0(non-offensive),1,text dominant,dish,revenge,text,text,v1
+image_ (2335).jpg,"ABRAHAM LINCOLN ONCE SAID
+""IF YOU'RE A RACIST I WILL ATTACK YOU WITH THE NORTH.""",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3954).jpg,THAT'LL TEACH THOSE ORPHANS NOT TO FUCK WITH ME,3(anger),3(very),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1447).jpg,"Me as a girIfriend  
+why aren't you laughing at me?Everything I say is funny and adorable  
+Basically",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (928).jpg,"MR MIME: THE BARRIER POKEMON. KNOWN TO MAKE WALLS AND HAVE SILLY HAIR
+THAT'S MY POKEMON",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2238).jpg,When you say something 3 times and someone still tells you to repeat yourself,3(anger),2(moderately),2(expressive),2(moderately),1,complementary,you,frog,text,image,v1
+image_ (3951).jpg,"You've been hit by
+You've been struck by A smooth criminal",3(anger),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1932).jpg,"I WOULD MAKE ANOTHER LOTR JOKE
+BUT ALL THE GOOD ONES ARAGORN",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (125).jpg,"WHAT IF I TOLD YOU
+YOU'RE RUBBISH",3(anger),1(slightly),4(offensive),3(very),1,text dominant,rubbish,you,text,text,v1
+image_ (2507).jpg,"THE FUCK IS THIS?
+THE FUCK IS THAT?
+",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3592).jpg,"BILL REFUSES TO BE LEFT
+DEAD BY DAYLIGHT",3(anger),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3335).jpg,"Waiting for season 8 of Gme of Thrones like...
+Me waiting Game of Thrones Season8",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1874).jpg,"WHEN ELENA KISSED LIAM
+Delena&Stelena Fans",3(anger),1(slightly),2(expressive),1(slightly),0,,,,,,v1
+image_ (2482).jpg,"SKEPTICAL BABY
+IS SKEPTICAL",3(anger),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3260).jpg,"YEAN 
+TECHNOLOGY...BITCH!",3(anger),2(moderately),2(expressive),3(very),0,,,,,,v1
+image_ (2040).jpg,"IS GAY
+MISOGYNY!YOU JUST HATE WOMEN!",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1805).jpg,"WHY THE FUCK
+DOES THE JOKER MEME KEEP SAYING ""NOBODY BATS AN EYE""?",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3490).jpg,"This is Bill
+Would you fuck Bill?
+Bill would fuck Bill
+Bill would fuck Bill Hard
+Bill is smart
+Be like Bill
+Go fuck yourself",3(anger),2(moderately),4(offensive),3(very),0,,,,,,v1
+image_ (3041).jpg,"SO YOU'RE TRYING TO TELL ME...
+THE GIRL YOU WAS GRINDING WITH LAST NIGHT IS YOUR SISTER FROM ANOTHER MOTHER?",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2413).jpg,"IS IT JUST ME WHO THINKS 
+MOST OF THE AWKWARD SEAL MEMES AWARE SULLSHIT",3(anger),1(slightly),4(offensive),2(moderately),0,,,,,,v1
+image_ (2122).jpg,"BLIZZARD WANTS TO BAN
+OVERWATCH PORN",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2923).jpg,"HOW I ALWAYS IMAGINED JUGGERNAUT'S HEAD...
+APOCALYPSE IS HERE TO DESTROY",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1875).jpg,"IF YOU VACCINATE YOUR KIDS NOW, THAT'LL BE THE END OF IT. I WON'T LOOK FOR YOU. I WON'T PERSUE YOU.
+BUT IF YOU DON'T,I WILL LOOK FOR YOU, I WILL FIND YOU, AND I WILL EDUCATE YOU ON BASIC FUCKING BLOLOGY.",3(anger),1(slightly),1(interactive),1(slightly),0,,,,,,v1
+image_ (3461).jpg,"WHY THE HELL IS A COVERNMENT THAT SPIES ON ITS OWN CITIZENS
+LECTURING MARK ZUCKERBERG ABOUT PRIVACY?!",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2763).jpg,"THE MOST DANGEROUS THING IN THE WORLD
+IS AN IMBECILE WHI THINKS HE'S A GENIUS!",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (2390).jpg,"MODI IS KILLING CORRUPTION JUST LIKE 
+RAHUL GANDHI KILLED THE DREAM OF CONGRESS",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2786).jpg,"EPIC WHITE STREAK
+MAKES UPFOR PUTTING
+BOYFRIEND IN COMA WITH A KISS?",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1446).jpg,"When your girlfriend is  silent during sex
+Do the roar",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2437).jpg,"Me,forcing this seal meme
+7 upvotes
+My better judgment",3(anger),1(slightly),4(offensive),1(slightly),1,complementary,me;7 upvotes;my better judgment,sea lion;sea lion;sea lion,text,image,v1
+image_ (637).jpg,DO YOU THINK GRAMMAR IS A GAME!?,3(anger),1(slightly),4(offensive),1(slightly),1,image dominant,policeman,cat,image,image,v1
+image_ (3492).jpg,WHEN YOU CATCH YOUR BROTHER WATCHING ANIME,3(anger),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,cat,text,image,v1
+image_ (1680).jpg,"WHY CAN YOU PEOPLE NOT UNDERSTAND?
+THE MEDICAL PROBLEMS I DON'T HAVE ARE THE REASON I CAN'T REMEMBER THE CRIMINAL ACTS I DIDN'T COMMIT",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1332).jpg,"DON'T YOU DARE GIVE THAT
+DOLLAR TO BERNIE, MADDI  
+DON'T YOU DANK DOLLAR
+DONATION DAY,MADDI",3(anger),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2136).jpg,"FISHIE
+Y U NO WAKE UP?!",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3810).jpg,"I AM NOT ANTI RELIGION.
+I AM ANTI SEXIST
+ANTI RACISM
+ANTI HOMOPHOBA
+ANTI VIOLENCE
+ANTI MISOGYNY
+ANTI SLAVERY
+ANTI IGNORANCE
+ANTI CHILD ABUSE
+ANTI OPPRESSION
+ANTI WAR
+RELIGION IS ANTI ME.",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1411).jpg,"OR IF THEY HAD GUN CONTROL
+YOU EVIL WHITE DEVIL
+",3(anger),2(moderately),4(offensive),1(slightly),0,,,,,,v1
+image_ (2880).jpg,"Lecturer.Who needs extra sheet?
+Class topper be like",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3407).jpg,Adolph Hitler breaks the Non-Agression Pact and invades the Soviet Union.(c.1941),4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1035).jpg,When ur one beer away fom blacking out and u see yourself in the mirror and wonder why u do this every weekend,4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,you,cat,text,image,v1
+image_ (3373).jpg,"RAHUL GANHI IN QUEUE OUTSIUDE SBI TO EXCHANGE RS 4,000
+MODIFYING INDIA!",4(sorrow),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2224).jpg,"DON'T HAVE ANY IDEA
+ABOUT YOUR BIRTHDAY",4(sorrow),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2892).jpg,"People:The drake meme is the only meme that has survived for more than 2 weeks
+Am i a joke to you?",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1243).jpg,"CASH ME OUTSIDE
+HOW BOUT NO",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3805).jpg,WHEN ITS VALENTINES DAY AND YOU HAVE MISOGYNY,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1404).jpg,"I THOUGHT GENE  
+WILDER  
+WAS ALREADY DEAD",4(sorrow),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3844).jpg,it's not that deep,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (574).jpg,Raining Cats and Dogs,4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,rainwater,cats and dogs,complementary,complementary,v1
+image_ (348).jpg,"ME WHEN I COME ON IMGFLIP AND I HAVE NO NOTIFICATIONS
+*sad potato noises*",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,me,potato,text,image,v1
+image_ (2245).jpg,"When the teacher has explained a question thirteen times to you and you still don't understand it.
+Please be patient I have autism
+i need this hat pepe pepememe pepememes pepethefrog sadfrog feelsbadman feelsgoodman frog meme memes savepepe rippepe
+",4(sorrow),1(slightly),2(expressive),1(slightly),0,,,,,,v1
+image_ (1642).jpg,"When you like a meme, but realize its about you
+move over Steve Harvey",4(sorrow),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3478).jpg,When you relax so hard you liquefy,4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,liquid,cat,text,image,v1
+image_ (3436).jpg,"""Facebook was a mistake.""
+-Mark Zuckerberg",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,text dominant,mistake,facebook,text,text,v1
+image_ (2448).jpg,"WAKING UP COLD AS FUCK
+BECAUSE YOU FORGOT TO CLOSE THE WINDOW
+It's that time of year again,warm in the day, freezing at night",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,seal,text,image,v1
+image_ (1165).jpg,"HAPPY BIRTHDAY
+
+ANOTHER YEAR CLOSER
+TO DEFLATED BALLS",4(sorrow),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (835).jpg,When it's your movie and all they care about is Spidey and Black Panther,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1628).jpg,"DISASTER MEMES By Andrew B CHurch
+A THEMATIC STUDY OF SOCIAL MEDIA CONTENT IN THE WAKE OF HURRICANE HARVEY",4(sorrow),3(very),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2237).jpg,YOUR GLASSES WILL NEVER BE 100% CLEAN,4(sorrow),1(slightly),2(expressive),1(slightly),0,,,,,,v1
+image_ (1909).jpg,"During 3rd hour on Fast Sunday
+I can't recall the taste of food,nor the sound of water",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (101).jpg,"My knowledge of Star   
+ Wars My knowledge of begin a normal human My knowledge",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,knowledge,book,text,image,v1
+image_ (680).jpg,This is a river of my tears,4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,tears,water,text,complementary,v1
+image_ (2776).jpg,"HEALING FACTOR
+CANT FIX MY BROKEN HEART",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (324).jpg,"When you listen to a sad country song.
+Yee *sniffles *haw",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,you,cat,text,image,v1
+image_ (297).jpg,"TEACHERS WAKING UP
+IN MAY",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,teachers,kid,text,image,v1
+image_ (938).jpg,"A moment of silence before the sacred tradition of ""Killing The Christmas Tree.""",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2858).jpg,"A Chinese ginger
+Now I can die in",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (172).jpg,"Every Middle class boys life
+Family Backlogs job
+Me
+Dreams
+Must Be Like",4(sorrow),3(very),2(expressive),0(non-offensive),1,complementary,Family Backlogs job;Dreams;Me,log;tire;man,text,image,v1
+image_ (1526).jpg,HI SANSA HOW ARE YOU?NOW LET'S MAKE THIS AWKWARD REAL QUICK LET ME TELL YOU HOW PRETTY YOU LOOKED THE NIGHT YOU GOT RAPED,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3489).jpg,"MAKES TIMELINE MANDATORY
+ONLY WAY TO ADVOID IT IS USE INTERNET EXPLORER",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (61).jpg,WHEN I'M TIRED AT WORK,4(sorrow),3(very),2(expressive),0(non-offensive),1,complementary,i,panda,text,image,v1
+image_ (2100).jpg,"did you know?
+Because of the way catch rates for Pokemon are calculated,the Ball has a 1 out of 65536 chance of failing.
+USES  MASTERBALL ON RATTATA
+FAILS",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (59).jpg,"sick 5 year old me
+my mom taking care of me",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,me;my mom,bear;frog,text,image,v1
+image_ (2679).jpg,"BELIEFS GETTING DOWNVOTED
+REFUSE TO DELETE",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2194).jpg,"""Lork give us the strength not to put hands on Trump and Melania.""
+#GeorgeHWBushFuneral
+12:07 PM `05 Dec 18`",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2073).jpg,"Troll Bollywood Memes
+CAN MODI NAME ANY COUNTRY IN THW WORLD WHR PPL HAVE DEPOSITED MONEY IN BANKS BUT CAN'T ACCESS IT?I HOPE PM WILL FIND PRACTICAL WAYS TO GIVE RELIEF TO THE COMMON PEOPLE
+#ManmohanSingh",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3645).jpg,MRW my boss asks me if I'm drunk,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (624).jpg,"life 
+me",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,life;me,athlete;ball,text,image,v1
+image_ (2907).jpg,"IF YOU TAKE LOOK AT MY RESUME
+YOU WILL SEE I'VE BEEN CHASING THAT RED DOT FOR ABOUT 5 YEARS",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1910).jpg,"WHEN THE COMMENT SECTION OF A POLITICAL MEME IS HEATING UP
+What can men do against such reckless hate?",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1589).jpg,"Harry...you have your mother's eyes...
+MY LIFE IS A LIE",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,text dominant,lie,life,text,text,v1
+image_ (117).jpg,"IF TIME IS MONEY,
+I AM OUT OF BOTH",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,text dominant,money,time,text,text,v1
+image_ (3507).jpg,"YOUR FREE SPEECH ENDS
+WHERE MY COMMUNITY STANDARDS BEGIN",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1924).jpg,"""ALREADY HAVE AN ACCOUNT"" I HAVE NO MEMORY OF THIS PLACE",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (105).jpg,"MY KNOWLEDGE OF HOW TO PLAY FANLASY FOOTBALL
+MY KNOWLEDGE OF HOW TO WIN FANLASY FOOTBALL
+SVGKING 
+SVG
+EPS
+PNG
+DXF
+3 VERSIONS IN BUNDLE",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,knowledge,book,text,image,v1
+image_ (3800).jpg,"YOU DON'T HAVE TO LIKE ME,I'M NOT A FACEBOOK STATUS.",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3837).jpg,"Michelle Obama...Quote ""White Folks Are What's Wrong With America""
+Now Imagine George Bush Saying ""Black Folks Are What's Wrong With America""Still Think There is No Media Bias",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2174).jpg,"I DON'T REMEMBER
+REPUBLICANS TALKING ABOUT UNITY WHEN I GOT ELECTED",4(sorrow),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1152).jpg,WHEN YOU SAY NOTHING AT ALL,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1551).jpg,"EDDARD_STARK HAS REJOINED THE GAME
+EDDARD_STARK HAS LEFT THE GAME",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (353).jpg,"iPhone7:no headphones
+iPhone8:no home button
+iPoneX:no changer
+iPone11:",4(sorrow),1(slightly),4(offensive),1(slightly),1,complementary,iphone11,air,text,image,v1
+image_ (1593).jpg,"& may the odds be ever in your favor!
+",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1782).jpg,My cats when someone puts a box on the carpet,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1990).jpg,DOES ANYONE ELSE CRY WHEN THEY GET F*CKING ANGRY???,4(sorrow),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (618).jpg,"Help me Obi-wan Kenobi
+You're my only hope.",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,text dominant,hope,you,text,text,v1
+image_ (3599).jpg,"WHEN SHE SAD...
+I MAKE IT BETTER!",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3808).jpg,"Genderqueer in Russia:My pronouns don't exist
+NOT BAD COMRADE
+why are u reading this?",4(sorrow),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (3577).jpg,"Exam marks grades are all myths of the world
+Alcohol and girls are not",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (384).jpg,"my depression
+memes",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,depression;memes,hole;hand,text,image,v1
+image_ (2552).jpg,"""ARE YOU DOLPH ZIGGLER'S",4(sorrow),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2208).jpg,"WHEN WATCHING SOCIALLY AWKWARD PENGUIN MEMES
+I ALWAYS HOPE THEY END RED",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (173).jpg,"INSTAGRAM
+REAL LIFE",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,instagram;real life,cat;cat,text,image,v1
+image_ (359).jpg,This is how I see the new iPhone,4(sorrow),1(slightly),4(offensive),2(moderately),1,image dominant,iPhone,kidney,image,image,v1
+image_ (2739).jpg,"THIS IS A PICTURE OF THE ONLY PERSON RESPONSIBLE
+IF TRUMP LOSES IN NOVEMBER",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2105).jpg,"PARENTS GET DIVORCED
+NO ONE WANTS CUSTODY",4(sorrow),2(moderately),2(expressive),1(slightly),0,,,,,,v1
+image_ (3846).jpg,"when you show your friend a talent you have been working for year and hits you with the ""o cool'",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,frog,text,image,v1
+image_ (3312).jpg,"Chidhood is time when you like Jerry and admire his samrtness
+Maturity is time when you understand,that Jerry is a compelete asshole and you feel sorry for Tom
+",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (225).jpg,"""You can't see me, l am a flower...""
+",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,flower,cow,complementary,image,v1
+image_ (1487).jpg,"""How to defend against Cristiano Ronaaldo?By giving him as less space as possible  and not letting him to shoot with his right.Against Messi?By praying.""-Giorgio Chiellini
+Giorgio Chiellini",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (533).jpg,"monday me
+*cries* salami time",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,me,cat,text,image,v1
+image_ (1534).jpg,Ghost on his way to Castle Black with Tormund and the rest of the wildings coz Jon has been a shitty dad to him.,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (55).jpg,"When the two smartest students
+in class have fifferent answers
+34.2   34.9
+Me answering South Africa",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,me;34.9;34.2,bear;bear;bear,text,image,v1
+image_ (2990).jpg,"THIS IS BILL
+BILL IS FEELING UNAPPRECIATED AT WORK.
+BILL DECIDES TO DO SOMETHING ABOUT IT INSTEAD OF FEELING DISGRUNTLED.
+BILL UPDATES HIS RESUME ON JOBSTREET.
+BE LIKE BILL.",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (51).jpg,"Me
+This one is just a real bear
+Self doubt",5(fear),3(very),2(expressive),0(non-offensive),1,complementary,me;selfdoubt ,human;bear,text,image,v1
+image_ (1665).jpg,"I WAS WITH HER
+...look what happened to me...",5(fear),3(very),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1670).jpg,"""I am not afraid of an army of lions led by a centipede; I am afraid of an army of centipedes led by a lion.""-American Proverb",5(fear),1(slightly),4(offensive),1(slightly),1,image dominant,lion,Donald Trump,image,image,v1
+image_ (3557).jpg,being single is so deeply a part of my identity that I truly don't know wtf I'd do with a boyfriend.Do u have to walk it?How often does it need to be fed?I'm not ready,5(fear),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (222).jpg,"Nolan
+Character's Wife
+HERE IT COMES!!",5(fear),3(very),2(expressive),0(non-offensive),1,complementary,Character's wife;Nolan,man;storm,text,image,v1
+image_ (1506).jpg,"I'm sorry about your godfather,Harry.",5(fear),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2674).jpg,"THAT FEELING YOU GET WHEN YOU WANT TO TAKE YOUR FRIENDS FOR A RIDE
+BUT NOBODY COMES BECAUSE THEY'RE TOO AFRAID OF YOUR DRIVING",5(fear),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3842).jpg,When you don't know if you have to fuck your wife or your daughter so you get confused and bomb Syria,5(fear),1(slightly),4(offensive),2(moderately),1,complementary,you,penguin,text,image,v1
+image_ (1278).jpg,"OFFICER,
+I SWEAR I ONLY HAD TWO BOOBS",5(fear),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (1872).jpg,"I DON'T KNOW WHO YOU ARE 
+I'VE LOST ALL MY PHONE CONTACTS",5(fear),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1819).jpg,when you're having a good time watching impractical jokers but also the punishment is a little too intense and you don't know if the lose is gonna die or not,5(fear),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3431).jpg,'DEADPOOL'CHRISTMAS MOVIE TITLE REPORTEDLY SET TO BE 'THE DEADPOOL BEFORE CHRISTMAS',5(fear),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (300).jpg,HR showing me all my posts about how much i hate my job,5(fear),1(slightly),4(offensive),1(slightly),1,complementary,me,cat,text,image,v1
+image_ (3574).jpg,"THE FACE YOU MAKE
+WHEN YOUR MOUTH WAS OPEN AND SOMEBODY SNEEZED",5(fear),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3631).jpg,"HOW DO YOU HATE CAPTAIN AMERICA?
+I MEAN,I LOVE CAPTAIN AMERICA AND I'M CANADIAN.
+spitnobaka:
+deadpool knows whats up",5(fear),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1880).jpg,"YOU'RE AFRAID OF REJECTION?
+WHAT'S THAT?",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3241).jpg,WHAT IF I TOLD YOU THAT MOST UK MUSLIMS ARE BRITISH,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3050).jpg,"YOU GOT A WEDDING?
+I GOT A FUNERAL.",6(hate),1(slightly),4(offensive),1(slightly),1,text dominant,funeral,wedding,text,text,v1
+image_ (1866).jpg,"When Kim Jong-un finally sees all those ""fat kid"" memes you been posting on 4chan",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,fat kid memes;Kim Jong-un,cloud;Sad Frog,text,image,v1
+image_ (2643).jpg,"ADVANCED TECH SPACECRAFT THAT CAN TRAVEL FASTER THAN THE SPEED OF LIGHT 
+HAS A HEADPHONE JACK",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2313).jpg,I HOPE THE WATER DOESN'T COME RUSSIAN IN,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2337).jpg,"What do you call a redneck bursting into flames?
+A Fire Cracker!",6(hate),1(slightly),4(offensive),1(slightly),1,text dominant,fire cracker,redneck bursting into flames,text,text,v1
+image_ (2573).jpg,"""It doesn't matter who wins or loses as long as the kids have fun"" said no real sports mom EVER.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2593).jpg,"MICROSOFT
+U MAD?",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2985).jpg,When you're happy Korea might become unified but you realize Kim Jong Un will find all the memes you made about him,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3080).jpg,"XEROX
+STEVE JOBS
+APPLE II",6(hate),1(slightly),4(offensive),0(non-offensive),1,complementary,steve jobs;xebox;apple 2,man;woman;woman,text,image,v1
+image_ (2656).jpg,SHOUT OUT TO OLD PEOPLE FOR GRADUATING HIGH SCHOOL WITHOUT GOOGLE,6(hate),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2298).jpg,"OH MY! AND WHERE DO YA THINK YOU'RE PUTIN THAT?
+WWW.THEVIRALEXPERIMENT.CO.UK",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1610).jpg,"when someone sneezes very hard and you are next to the person:
+jesus
+be more quiet geez",6(hate),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3015).jpg,ALIENS,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,aliens,clouds,text,image,v1
+image_ (3064).jpg,"SO YOU'RE TELLING ME, YOU BUY COOKED FOOD FROZEN, TOO COOK IT AGAIN?",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3155).jpg,"yes, i know i got hair all over the couch...
+it's called FURniture isn't it?",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (3192).jpg,"WHEN YOUR GF BECOME YOUR WIFE
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (705).jpg,Some men just want to watch the world burn,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,world,ball,complementary,image,v1
+image_ (421).jpg,"2010
+THE CAKE
+IS A  LIE",6(hate),1(slightly),4(offensive),1(slightly),1,text dominant,lie,cake,text,text,v1
+image_ (2989).jpg,"when u trapped b/w the dichotomy that is fourth wave inclusive millennial feminism and the capitalistic values that have been indoctrinated into ur understanding of the world
+Hoe, but then make it fashion",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2957).jpg,"David Duke Follow
+@DrDavidDuke
+IT'S OKAY TO BE WHITE",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (482).jpg,,6(hate),1(slightly),4(offensive),1(slightly),1,image dominant,Donald Trump;Vladimir Vladimirovich Putin;Melania Trump,man;woman;woman,image,image,v1
+image_ (2574).jpg,"SOCCER PLAYERS PRETEND THEY'RE HURT
+HOCKEY PLAYERS PRETEND THEY'RE NOT",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2560).jpg,"MOM 
+I THOUGHT YOU SAID I COULD MEET A REAL QUARTERBACK",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2709).jpg,"I'LLGIVE THAT BITCH A NECKLACE
+BITCHES LOVE NECKLACES",6(hate),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (818).jpg,"WHEN YOU JUST WATCHED ENDGAME AND HAVE ALL THE SPOILERS.
+You're not the only one cursed with knowledge",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1167).jpg,"IF SOMEONE PLAYS
+
+COUNTRY MUSIC",6(hate),1(slightly),2(expressive),1(slightly),0,,,,,,v1
+image_ (2441).jpg,"WHEN YOU'RE WATCHING A MOVIE
+AND YOUR PARENTS WALK IN AT THE SEX SCENE",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2324).jpg,"So that's Sarah Palin's house?
+God, what awful curtains.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1834).jpg,KIM-JONG II MEMES ARE COMING,6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3454).jpg,STILL HAS SMALL PENIS,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1837).jpg,"""I can show you the world...""",6(hate),1(slightly),4(offensive),0(non-offensive),1,complementary,world,volcano,text,image,v1
+image_ (1768).jpg,"""People will believe anything I say now. I'm like a god just because I have a beard and say words like 'exponential'. I could literally say ' eating ass cures cancer' and people believe it."" - Jim Careey
+BREAKING NEWS
+Eating Ass Cures CAncer",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (2244).jpg,"This is a Nicki Pepe. It only appears one in every 20,000 meme. This is very rare Pepe. Repub in 20 secs or risk having bad luck for life.",6(hate),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (3127).jpg,"THE HILARIOUOS BOOK OF 
+FIDING NEMO
+MEMES AND JOKES 
+CONARD PHELPS",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (553).jpg,"I'M NOT ORANGE.
+I'M PEACH!!",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,peach,Donald Trump,text,image,v1
+image_ (3897).jpg,"Marco, stop trying to confuse the people with FACTS.",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (3838).jpg,"Hey Hill,Whatchu doing?
+Running the world.",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1833).jpg,"KIM JONG UN SAYS HES GONNA NUKE THE US 
+HA, UR SO FUNNY KIM",6(hate),2(moderately),4(offensive),1(slightly),0,,,,,,v1
+image_ (2217).jpg,"WHY YES KATY PERRY,
+I AM WIDE AWAKE
+BECAUSE TAYLOR SWIFT TOLD ME TO KEEP MY EYES OPEN",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (1515).jpg,"SEASON 1
+ONLY A FOOL WOULD MEET THE DOTHRAKI
+SENSON 7
+IN AN OPEN FIELD",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (3514).jpg,Don't tell anyone but I just peed in the pool,6(hate),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (554).jpg,"I'M NOT ORANGE
+I'M PEACH",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,peach,Donald Trump,text,image,v1
+image_ (788).jpg,"Teacher When You Horse Play In Lab
+Your In Big Trouble",6(hate),1(slightly),3(entertaining),0(non-offensive),1,complementary,teacher,cat,text,image,v1
+image_ (603).jpg,"WOLF IN SHEEPS CLOTHING
+There lies a traitor in our midst
+",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,sheep,wolf,complementary,complementary,v1
+image_ (821).jpg,"CAPTAIN AMERICA 
+CAPTAIN MARVEL
+CAPTAIN COLD 
+CAPTAIN DEADPOOL
+Aye aye cap'n",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2979).jpg,"-CAT, WHAT'S YOUR OPINION ON THE BRITAIN LEAVING THE EU?
+-I THINK YOU SHOULD REPEATEDLY ASK TO LEAVE, THEN WHEN THE DOOR OPENS JUST SIT THERE AND STARE AT IT. THAT'S WHAT I WOULD DO.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1600).jpg,"HONEY, THE ONLY ACCESSORY THAT COULD SAVE THAT OUTFIT IS AN INVISIBLIITY CLOAK.",6(hate),2(moderately),2(expressive),1(slightly),0,,,,,,v1
+image_ (1857).jpg,"Remember Shanghai Noon?
+This is them now... feel old yet?",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2967).jpg,Mark Zuckerberg on his way court,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1663).jpg,"WANTS TO BAN VIOLENT VIDEO GAMES
+DOESN'T TRY TO BAN VIOLENT WARS IN MIDDLE EAST
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (436).jpg,"splish splash
+your opinion is trash",6(hate),1(slightly),4(offensive),1(slightly),1,text dominant,trash,your opinion,text,text,v1
+image_ (210).jpg,"Youtubers
+Lawyers
+""I don't own the rights to these songs""",6(hate),2(moderately),2(expressive),0(non-offensive),1,complementary,Youtubers;lawyers,Spongebob squarepants;dog,text,image,v1
+image_ (1367).jpg,"Friends who try to make you smile when  you're sad are the best kind of friends  
+extremist  
+Tag a friend who always makes  you smile  
+(@ meme. extremist)",6(hate),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (412).jpg,"Me  Life Goals
+My Future
+Where I'm headed",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,future;life goals,pit;car and money and apartment,text,image,v1
+image_ (3980).jpg,"NIGHTMARES
+Are made of this.",6(hate),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (2205).jpg,THERE'S SOMETHING NOT QUITE RIGHT ABOUT THE NEW GUY,6(hate),1(slightly),3(entertaining),0(non-offensive),1,complementary,penguin,cat,complementary,image,v1
+image_ (2517).jpg,spiderman homecoming looks amazing,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (528).jpg,"SOME PEOPLE IN THE MORNING
+ME",6(hate),1(slightly),4(offensive),0(non-offensive),1,complementary,some people;me,elephant;elephant,text,image,v1
+image_ (1021).jpg,"The ""I don't watch The Big Bang Theory because I'm smart!""starter pack
+Science 10
+POSTS INSULTING MEME
+THINKS HE'S COOL
+The ""you don't watch the Big Bang Theory???""starter pack
+The smug redditor ""I don't like The Big Bang Theory cuz I'm smart!!1!1!!""starter pack
+",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2999).jpg,"Faggot Gamer
+Liam
+Sees you die in game, dies with you",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (3215).jpg,"I HAVE MY ARMY
+WE HAVE NOSES",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1601).jpg,"Edward... you sparkle.
+I know.
+That's kind of gay.",6(hate),2(moderately),4(offensive),1(slightly),0,,,,,,v1
+image_ (3474).jpg,"normal people
+me and my shitty self-harm jokes",6(hate),2(moderately),3(entertaining),0(non-offensive),1,complementary,normal people;me and my shitty self-harm jokes,man;man,text,image,v1
+image_ (3011).jpg,"WHAT I TOLD YOU
+TODAY'S SECRET WORD?",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2311).jpg,"No matter where you hide 
+In Syria,
+I Will Find You And I Will Kill You",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1169).jpg,"BUYS ROUGH COUNTRY
+
+SHOCKED WHEN IT TIDES JUST LIKE IT SOUNDS",6(hate),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1836).jpg,"I WISH I WA KIM JONG
+HEALTHY",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v1
+image_ (836).jpg,"CAPTAIN AMERICA'S SHIELD
+HAWKEYE'S SHILED",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,Hawkeye's shield,man,text,image,v1
+image_ (2959).jpg,"When people say Spider-Man 3 is the worst Spiderman film, but the you show them The Amazing Spider-Man2
+OH NO,THIS IS MUCH WORSE",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (152).jpg,"I don't want to see you
+You are now ghost",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,ghost,sheep,text,image,v1
+image_ (2328).jpg,Vladimir Putin absorbing the life force of an innocent child,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,life force,gas,text,image,v1
+image_ (1626).jpg,"STATE AND FEDERAL RESOURCES ARE STRUGGLING TO GET INTO IMPACTED AREAS...
+H.E.B
+EMERGENCY RESPONSE
+H.E.B-OUTTA THE WAY WE'RE COMING.",6(hate),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3128).jpg,"I'D ASK YOU WHERE YOUR BOSS IS...
+BUT, I'M WITH GENE WILDER",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (980).jpg,"my bank account watching me spend money i don't have
+caption this",6(hate),1(slightly),3(entertaining),0(non-offensive),1,complementary,bank account;me,man;woman,text,image,v1
+image_ (744).jpg,"WHAT HAS THE GOP GIVEN US?
+LIES
+RACISM
+XENOPHOBIA
+SEDITION
+VIOLENCE
+EXTREMISM
+AUTHORITARIANISM
+WHAT THE H*LL
+DO WE NEED REPUBLICANS FOR?",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,Republican,elephant,complementary,image,v1
+image_ (634).jpg,"SIR, ARE YOU SURE
+VIDEO KILLED THE RADIO STAR",6(hate),1(slightly),4(offensive),1(slightly),1,image dominant,policeman,cat,image,image,v1
+image_ (1806).jpg,"You put candy in eggs around the office
+And everyone loses their minds!",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2624).jpg,"""I fear the day that technology will surpass our human interaction. The world will have a generation of idiots.""
+-Albert Einstein",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2303).jpg,"GIVE ME A SEC
+I'M PUTIN ON MY GLASSES",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (2348).jpg,"WHITE COLORED
+RACISM 
+WHITE SAFE SPACE FOR COLORED
+SOCIAL JUSTICE",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (953).jpg,"This is also Bill.
+Don't be like this Bill.",6(hate),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (2538).jpg,"OH, I'M SORRY
+WERE YOU LOOKING FOR DEADPOOL?
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1832).jpg,"I EAT IT.
+PLEASE SIR. NO.",6(hate),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (906).jpg,The moment you see Two teachers flirting,6(hate),2(moderately),2(expressive),0(non-offensive),1,complementary,you,Mr.Bean,text,image,v1
+image_ (1310).jpg,"WHAT ARE FEMINISTS BURNING IN 2017
+THE LATEST MILITANT TRENDS
+MANCHEGO CHEESE TOO MUCH MAN IN IT
+MANDOLINS TOO MUCH MAN IN THEM
+THE DOOR THAT GUY HELD OPEN BURN ALL THE DOORS
+BRAS STILL AT IT!",6(hate),2(moderately),4(offensive),2(moderately),0,,,,,,v1
+image_ (2623).jpg,"BACK IN MY DAY 
+WE DIDN'T HAVE TECHNOLOGY SO BY OLD PERSON LAW YOU CAN'T USE IT.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v1
+image_ (1005).jpg,"YOU CAN'T MAKE A HALF SANDWICH
+IF IT'S NOT HALF OF A WHOLE SANDWICH,IT'S JUST A SMALL SANDWICH",6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1434).jpg,when his point is valid and you just  kinda sit there like：,6(hate),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1606).jpg,HOLY SHIT! SHE SWALLOWS!,7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3879).jpg,"Rahul Gandhi after his speech
+YOU CANNOT BE SERIOUS
+People after Rahul Gandhi's speech",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1288).jpg,"MAKE A FEMINIST JOKE ON IMGUR TO LIGHTEN THE MOOD
+FUCK ME, RIGHT?",7(surprise),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (2696).jpg,"Did you know?
+Titanic was Filmed ina Pool and The Water was Warm",7(surprise),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (2121).jpg,"remember when the bad luck brian meme lasted us from 2012-2015?remember in 2016 when we had one viral meme a month?remember last week when we had a viral spongebob meme an hour
+Meme half-lives are getting shorter",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1948).jpg,"STAY WEIRD
+IT'S LEDAL AND FUN",7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3444).jpg,"2000-putin wins
+2008 and 2012-putin wins
+2018-putin wins again",7(surprise),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1912).jpg,"WHO DA MAN?! Gandalf!
+...
+Who said that?",7(surprise),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (398).jpg,"COCAINE.
+SO MUCH COCAINE.",7(surprise),2(moderately),2(expressive),0(non-offensive),1,complementary,cocaine,snow,text,image,v1
+image_ (1635).jpg,"Is it too late now to say sorry?
+What do you mean?
+Hello, it's me.",7(surprise),1(slightly),3(entertaining),1(slightly),0,,,,,,v1
+image_ (2140).jpg,"WHEN YOU REALISE THE TURTLE
+SMOKES WEED",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (841).jpg,"NOSE BLEED???
+JUDGE! SLOW PLAY!",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1194).jpg,"TOM HOLLAND 
+YOUNG STAN LEE
+
+COMIC BOOK THINGS",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (882).jpg,BRAZZERS LOGO IS THE SAME AS MR. BEAN MEME...,7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3389).jpg,When you rock back in your chair farther than expected and your life flashes before your eyes,7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1581).jpg,"Dragons
+Hagrid
+Not revealing Hogwarts secrets",7(surprise),1(slightly),3(entertaining),0(non-offensive),1,complementary,Hagrid;Dragons;not revealing Hogwarts secrets,man;woman;woman,text,image,v1
+image_ (1290).jpg,"LIST OF THINGS
+FEMINISTS THINK ARE RIGHT",7(surprise),1(slightly),4(offensive),0(non-offensive),1,complementary,list of things feminists think are right,a small piece of paper,text,image,v1
+image_ (287).jpg,"Netflix:""Are You Still Watching?""
+Me:
+",7(surprise),2(moderately),2(expressive),0(non-offensive),1,complementary,me,cat,text,image,v1
+image_ (3525).jpg,"LET ME PUT MY WAND...
+WHERE THE MAGIC HAPPENS",7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3695).jpg,"HOW I FEEL LOOKING FOR SOMEONE WITH A PEN
+ME
+THE NURSE WITH AN EXTRA PEN",7(surprise),2(moderately),3(entertaining),0(non-offensive),1,complementary,me;the nurse with an extra pen,man;man,text,image,v1
+image_ (1926).jpg,WHEN SHE STARTS TALKING ABOUT BEING A FEMINIST,7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (3629).jpg,"The first time Deadpool met Spider-Man,he told him that he was Spider_Man from the future.",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (878).jpg,"WHEN YOUR BABY'S ULGY
+AND WHEN IT OPENS IT EYES",7(surprise),1(slightly),3(entertaining),0(non-offensive),1,complementary,baby,Mr.Bean,image,image,v1
+image_ (1706).jpg,"WAHT IF HITLER WERE THE SECOND COMING OF CHRIST?
+CERTAINLY WOULD EXPLAIN HIS ISSUE WITH THE JEWS",7(surprise),1(slightly),4(offensive),3(very),0,,,,,,v1
+image_ (1573).jpg,"I LEARNT A NEW MAGIC TRICK
+WHAT'S IT LIKE?
+IF U JUST BEND OVER,MY WAND WOULD JUST DISAPPEAR",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (615).jpg,Sailor moon or something idk I never watched it,7(surprise),1(slightly),2(expressive),0(non-offensive),1,image dominant,sail,moon,image,image,v1
+image_ (799).jpg,SH OK,7(surprise),1(slightly),2(expressive),0(non-offensive),1,complementary,o,mouth,complementary,image,v1
+image_ (1737).jpg,"HOW DOES HITLER DRIVE HIS CAR?
+HE HITS THE GAS",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1398).jpg,"WAIT,YOU'RE HOW OLD?
+HAPPY BIREHDAY",7(surprise),2(moderately),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (2928).jpg,"JUNK DNA????
+A HIDDEN ALIEN MESSAGE
+WHY DID ALIENS HIDE KNOWLEDGE IN DNA?
+BECAUSE RAIN DESTROYS CARDBOARD BOXES",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (1269).jpg,I DRUNK A BOTTLE AT THE MILK FACTORY CALLED HORMONES...WHAT DOES THAT MEAN?,7(surprise),2(moderately),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1378).jpg,"YOU LIFT TOO?  
+DID WE JUST BECOME  
+BEST FRIENOSP? 
+Oh yea we did  workout  bodybuilding crossfit strong  motivation instalike powerlifting  
+bench deadlift squat squats  gymmemes gymhumor love  
+funny instamood gymmotivation  
+jokes legday girlswholift fitchick  fitspo gym fitness bossgirls",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (889).jpg,"WHEN THEY SAY WON'T HURT
+BUT IT BURNS LIKE THEY ARE ACTUALLY PISSING IN THE WOUND",7(surprise),2(moderately),2(expressive),1(slightly),0,,,,,,v1
+image_ (1911).jpg,"why are you posing? 
+GOOGLE EARTH IS ALWAYS TAKING PICS.",7(surprise),1(slightly),1(interactive),0(non-offensive),0,,,,,,v1
+image_ (1394).jpg,"When that one friend who never  has anything intelligent to say  actually says something smart: 
+sorelatable. tumblr. com",7(surprise),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v1
+image_ (2543).jpg,"OH SHIT NO
+I FORGOT MY LOGIN",7(surprise),2(moderately),2(expressive),1(slightly),0,,,,,,v1
+image_ (883).jpg,YOU CANNOT BE SERIOUS,7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v1
+image_ (1748).jpg,"HEIL HITLER
+I MEAN TRUMP",7(surprise),1(slightly),4(offensive),1(slightly),1,text dominant,Hilter,Trump,text,text,v1
+image_ (804).jpg,10 YEAR CHALLENGE WITH NO FILTER,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2260).jpg,"BELIEVES THEFT IS A VIOLATION OF PROPERTY RIGHTS
+STEALS THE WORD ""ANARCHIST"" FROM ANARCHO-COMMINISTS
+(Rand) Theft is a violation of property rights, unless we do it.
+Because we're special.
+#EndTheFed #RonPaul
+",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (64).jpg,"Don't touch my Cocaine
+Image-670885]Cocaine Bear Know Your Meme",3(anger),2(moderately),2(expressive),0(non-offensive),1,complementary,cocaine,snow,text,image,v2
+image_ (2126).jpg,"GETS GROUPED WITH FOUR HOTTEST MEME GIRLS
+CLAIMED BY THE OVERLY ATTACHED ONE",7(surprise),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (490).jpg,"Chocolate comes from cocoa,which is a tree.
+That makes it a plant.
+Chocolate is salad",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,salad,chocolate,text,text,v2
+image_ (153).jpg,"MONDAY
+MY JOB
+ME",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,monday;job;me,man;door;man,text,image,v2
+image_ (1725).jpg,He ran it in 9.58 seconds,7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2648).jpg,"HIGHER EDUCATION IS GREAT, ESPECIALLY FOR STEM FIELDS, AND YOU SHOULD DEFINITELY PURSUE IT
+ BUT STAY AWAY FROM GETTING A PHD IN A STEM FIELD UNLESS YOU WANT TO BE RELEGATED TO TEMPORARY CONTRACT WORK AND RESEARCH GRANTS. NEITHER OF WHICH ALLOW YOU TO PROFIT MUCH OR AT ALL FROM YOUR EFFORTS.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3097).jpg,"Hey girl.
+If I had a hammer, I'd smash the patriarchy...",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2356).jpg,"1965
+What difference 50 years makes...
+2015
+Not a single American flag.",2(love),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3354).jpg,When the rest of the cuntry stops to see what Kentucky is to up to and it's this guy...,7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (288).jpg,"When the client wants to combine options 1 and 2
+SHORSE",6(hate),1(slightly),2(expressive),0(non-offensive),1,image dominant,horse,shark,image,image,v2
+image_ (1851).jpg,Kim jong il Kim jong lil,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (312).jpg,"MY WHOLE BODY IS SORE
+BUT GYM IS LIFE
+The dilemma.",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,text dominant,life,gym,text,text,v2
+image_ (3613).jpg,"CHUCK PASSED KIDNEY STONES LAST WEEK
+ALL SIX INFINITY STONES",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3643).jpg,"HEY MAN
+YOU SEEN MY HAT?",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1974).jpg,Hey Minion you're so fine you're so fine you blow my mind hey minion hey minion!!I bet you sung that instead of read it.,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (7).jpg,"*Foot hanging off the bed*
+My cat:",3(anger),1(slightly),2(expressive),0(non-offensive),1,image dominant,shark,cat,image,complementary,v2
+image_ (1585).jpg,I am surrounded by idiots,3(anger),1(slightly),2(expressive),0(non-offensive),1,complementary,idiots,classmates,text,image,v2
+image_ (239).jpg,Every flower is a soul blossoming in nature.,2(love),3(very),2(expressive),0(non-offensive),1,text dominant,soul,flower,text,text,v2
+image_ (2554).jpg,"I SHOULD JUST THROW IN THE TOWEL
+NOO! THAT MIGHT GET INTERCEPTED TOO!!!",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2193).jpg,"OBAMA'S FAREWELL WORDS
+""YES WE DID""DESTROY AMERICA",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2041).jpg,I lost everything,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2219).jpg,"DAD. WHAT IS LOSING?
+I DON'T KNOW SON. WE ARE PENGUINS",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2028).jpg,When women need more rights but gender doesn't exist,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2456).jpg,"I SAW A HOMELESS MAN AND GAVE HIM $1.00
+I SAW A HOMELESS MAN AND GAVE HER $0.77",4(sorrow),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2703).jpg,"NICE JOB,SEARS
+",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2647).jpg,"""I.T. IS WORKING ON IT""
+FALSE.I.T.CONTAINS NEITHER INFORMATION NOR TECHNOLOGY",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (522).jpg,"Your sadness
+Me doing my best to make you smile 2 meme at a time",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,your sadness;me,car;cat,text,image,v2
+image_ (1754).jpg,"when you make a Hitler meme and your friend outs himself as a neo Nazi
+I'm with you. We're the same. you and me. We're the same, don't you see?
+Falling down to their level
+",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (3527).jpg,ONLY RESPECTING WOMAN YOU'RE ATTACHED TO ISN'T RESPECTING WOMAN,5(fear),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (50).jpg,"red panda picture
+me
+refreshing",1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,me;red panda pictures,raccoon;faucet,text,image,v2
+image_ (3193).jpg,When you start to take care  of your son and look for an actual job instead of being a rapper,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,get a clean SLATE,white skin,text,image,v2
+image_ (3423).jpg,GOES TO NOLLEGE FOR COMPUTER TECHNOLOGY ENDS UP ASKING SIRI HOW FIX IT,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2612).jpg,"Remember Success Kid?
+This is him now.
+Feel old yet?",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,Thanos,kid,image,image,v2
+image_ (127).jpg,Camouflage Level:Slipper,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,rabbit,slippers,image,complementary,v2
+image_ (1381).jpg,Your reaction when your best friend  tells you that they're going to hang  out with their other best friend,7(surprise),2(moderately),2(expressive),0(non-offensive),1,complementary,you,man,text,image,v2
+image_ (3329).jpg,This is a picture of an Elephant seal in 1936.,3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (1541).jpg,"JON I NEED TO GO NOW
+Rajkanwar Chopra
+DANY PLEASE STAY,I INCEST",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (133).jpg,"SOME PEOPLE IN THE MORNINGS
+ME",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,some people;me,leopard;rabbit,text,image,v2
+image_ (2970).jpg,"IF YOU WANT TO EXPOSE FAKE FRIENDS AND HATERS
+START EXPOSING YOUR BLESSINGS AND FAVOR AND SEE WHO CLASPS FOR YOU
+ITZ ALL LOVE",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2825).jpg,"Which team are you in?
+""Artificial Intelligence is a threat to humans in the longrun.""
+""Artificial Intelligence will boost the progress of humans in the longrun.""
+",1(happiness),1(slightly),2(expressive),0(non-offensive),1,text dominant,threat,Artificial Intelligence,text,text,v2
+image_ (170).jpg,Me trying to turn my life around:,4(sorrow),3(very),2(expressive),0(non-offensive),1,complementary,me,truck,text,image,v2
+image_ (826).jpg,"I am inevitable
+Hi inevitable I'm dad
+nobody: rats in the 14th century:",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1188).jpg,"DEAR GIRLS,BEFORE
+YOU CALL A GUY UGLY
+YOU SHOULD REMEMBER
+HE DOES NOT WEAR MAKEUP",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1287).jpg,"We Can Do It!
+RADICAL FEMINISM
+It's no longer about the legitimacy of women's original complaints, but the inherent in-justice of their proposed solutions",3(anger),2(moderately),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2469).jpg,"Rose are red
+this rhyme makes no fucking sense
+Stawars is sexist-""the dark side""symnolizes women on our periods
+If you say this doesnt rhyme you are Fake News",3(anger),2(moderately),2(expressive),1(slightly),0,,,,,,v2
+image_ (3037).jpg,House Targaryen,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3766).jpg,"Did you know?
+Kim Jong Un is the new face for Vogue",5(fear),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2435).jpg,"WHEN I SEE PEOPLE
+TRTING TO SELL PRIVATE LANDS",3(anger),1(slightly),2(expressive),1(slightly),0,,,,,,v2
+image_ (25).jpg,me an egg,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,egg,dog,text,image,v2
+image_ (762).jpg,PERFECTION IS KEY TO LIFE,2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,key,perfection,text,text,v2
+image_ (1227).jpg,"Communicating entirely through the Distracted Boyfriend meme
+People of the future
+Traditional human language ",2(love),3(very),3(entertaining),0(non-offensive),1,complementary,people of the future;communicating entirely through the Distracted Boyfriend meme;traditional human language,man;woman;woman,text,image,v2
+image_ (3086).jpg,"I don't always stay in an abusive relationship
+But when I do, it's with the Buffalo Bills!",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (1514).jpg,"Got his life back
+Got her eyes back
+You bang in there Theon.....",4(sorrow),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1182).jpg,"GOOGLED
+""ATTACK ON DEADPOOL""
+
+OH MY GOD!
+...I THINK I LEFT THE OVEN ON HOME!
+
+WAS NOT DISAPPONTED
+
+======Mangapanda
+======",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (753).jpg,EDUCATION IS KEY,2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,key,education,text,text,v2
+image_ (3340).jpg,JEHOVAH'S WITNESSES WHEN ARMAGEDDON COMES,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1577).jpg,"Why is the Ravenclaw symbol an eagle?
+What other animal would you want it to be?
+oh I dont know,maybe,a Raven?",3(anger),2(moderately),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (3013).jpg,"I WILL FIND YOU
+AND GET MY TUPPERWARE BACK",5(fear),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1509).jpg,"When you and your friends are playing Minecraft and they all want to play Fortnite
+Where have all the men gone?",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (2689).jpg,"'ON THE TITANIC'
+jack:SIR ID THE SHIP SINKING
+CAPT:NO ITS DOING A FUCKING WHEELY!
+YOU DONT SAY!!",3(anger),2(moderately),4(offensive),2(moderately),0,,,,,,v2
+image_ (3377).jpg,"I'm not saying you should vote for Bernie Sanders
+But you should vote for Bernie Sanders",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (1118).jpg,"Ok let me see what you get there.
+CONOOMS?
+You don't know how long we're gonna be stuck in here!WE may have to ropopulate the Earth.
+And CONDOMS are the way to do that?!",7(surprise),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (245).jpg,,4(sorrow),3(very),2(expressive),0(non-offensive),1,image dominant,human,flower,image,image,v2
+image_ (2962).jpg,When you see the gas bill,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2960).jpg,"ALLEN
+@_spideryified Follow
+We all konw who's winng...krusty krab vs chum bucket
+2:51 PM - 17 Mar 2018
+113 Retweets 230 Likes",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3387).jpg,When your aunts gets the socks you wanted for xmas,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (565).jpg,THE GOVERNMENT IS YOUR NEW MASTER,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,you;goverment;master,puppet;hand;goverment,text,image,v2
+image_ (3724).jpg,"Harvey and Irma,Married 75 Years,Marvel at the Storms Bearing Their Names
+Is this cute?I can't tell",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3708).jpg,"dracosredemption:
+The girl next to Crabbe looks like Crabbe with a wig on.",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (939).jpg,"It doesn't have to be like this
+Justin
+Selena
+Beliebers
+When it can also be like this Selena Justin Beliebers
+Justin has 2 hands",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (469).jpg,"PATIENCE 
+THE KEY TO SUCCESS",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,key,patience,text,text,v2
+image_ (2546).jpg,"AM NOT SPIDERMAN
+AM SPODERMAN",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (595).jpg,"Quarantine
+Me
+Quarantine",3(anger),1(slightly),4(offensive),1(slightly),1,complementary,Quarantine;me,hand;bat,text,image,v2
+image_ (1799).jpg,"GOOD NEWS, PEOPLE
+I'M NO LONGER DANGER TO SOCIETY.",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (3594).jpg,"LOVE IS IN THE AIR?
+WRONG
+NITROGEN,OXTGEN AND CARBON DIOXIDE ARE IN THE AIR",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2323).jpg,"SORRY I'M LATE
+NEEDED MORE POPCORN",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (291).jpg,"BACK TO SCHOOL REMIMDERS
+TEACHERS
+",5(fear),3(very),2(expressive),0(non-offensive),1,complementary,teachers;reminders,man;crowd,text,image,v2
+image_ (2162).jpg,When the fish starts to look a little too comfortable in their tank,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3475).jpg,HURRY UP I REALLY HAVE TO GO,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2944).jpg,"Can I get an appraisal on this?
+...Tom and Jerry memes",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2496).jpg,"BE WITH SOMEONE 
+YOU CAN BUILD AN JUST SOMEONE YOU MAKE LOVE TO.",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (3406).jpg,"HAHAHA GREAT POST!
+WELL MEME'D MY FRIEND!",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3374).jpg,waiting on the coffe to brew like...,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (552).jpg,"IM NOT ORANGE
+I'M PEACH!!",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,peach,Donald Trump,text,image,v2
+image_ (2611).jpg,"RAN INTO MY EX
+SHE GOT FAT",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2158).jpg,"I'M NEVER DRINKING AGAIN
+OH LOOK!ALCOHOL!",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (30).jpg,"LOOK AT ME
+I'M A YOUNG,VIBRANT HAM",1(happiness),3(very),4(offensive),3(very),1,image dominant,pig,Donald Trump,image,image,v2
+image_ (2987).jpg,It's been 3 months and my parents still haven't noticed,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2218).jpg,"Despite his parents' reassurances, Bill couldn't shake the nagging suspicion he might be adopted.",6(hate),1(slightly),4(offensive),0(non-offensive),1,complementary,penguin,cat,text,image,v2
+image_ (338).jpg,,6(hate),2(moderately),4(offensive),2(moderately),1,image dominant,tomato,Donald Trump,image,image,v2
+image_ (1048).jpg,CHILL DUDE I ONLY TOOK ONE COOKIE.OKK?,5(fear),3(very),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1801).jpg,"What happened, Mike?
+Your... your balls drop off?",3(anger),2(moderately),4(offensive),1(slightly),0,,,,,,v2
+image_ (3735).jpg,"When there are no ceilings, the sky's the limit.
+",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3289).jpg,"All of Deadpool's body parts that he'd lost over the year once found each other and formed back together to become one,which created an evil Deadpool.",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1657).jpg,"When u get a little too drunk and start talking to strangers in the bathroom
+Hi Hun
+Luv ur dress where;s it from xx",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,dog,text,image,v2
+image_ (154).jpg,How to confuse a vegan,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,image dominant,sheep,cauliflower,image,image,v2
+image_ (3773).jpg,CALM,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (79).jpg,"your cheek
+you looking away
+me",2(love),2(moderately),2(expressive),0(non-offensive),1,complementary,me;cheek;you,seal;fish;cat,text,image,v2
+image_ (1564).jpg,"WHEN YOU SAY YOU HAVE THE WORST PABENTS EVEB
+gameofthrones gotmemes hbo",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2317).jpg,"Putin has a slogan too...
+""Make Russia Great Again!""
+TEANDERTHAL PARTY
+Crooked Hillary,
+Crooked Hillary,
+Crooked Hillary,
+Crooked Hillary!",6(hate),1(slightly),4(offensive),1(slightly),1,image dominant,puppet,Donald Trump,image,image,v2
+image_ (3107).jpg,"FORGOT WHERE I PUT MJOLNIR
+THEN IT CAME TO ME.",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1074).jpg,I put an orange on my cat and now he looks like an egg,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2385).jpg,VICTORY IS STATE OF MIND ,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2626).jpg,"I WON'T BE IMPRESSED BY TECHNOLOGY UNTIL THE DAY_
+I CAN CLOSE THE YOUTUBE APP BUT THE MUSIC CONTINUES PLAYING",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (801).jpg,NICOLAS CAGE IS OUR NATIONAL TREASURE,2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,treasure,Nicolas Cage,text,text,v2
+image_ (1684).jpg,"""I'll just blame HIllary
+and the Americans will believe me!?
+It works for this idiot, so why not?",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2454).jpg,"IF YOU DIDN'T WAT THE MEN'S RIGHTS MOVEMENTS TO GROW
+YOU SHOULDN'T HAVE FOUGHT SEXISM WITH SEXISM",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3394).jpg,"WHY TAKE A DEGREE?
+WHEN YOU CAN CHULL WITHOUT IT",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (179).jpg,"When your boss says,""let me get on your computer for a minute...""",7(surprise),2(moderately),2(expressive),0(non-offensive),1,complementary,you,dog,text,image,v2
+image_ (2226).jpg,"Normies killed spooky memes but at least we have penguin memes which was my entire childhood
+spooktober was messy this year",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (292).jpg,"TAKING NOTES
+IN THE 21ST CENTURY",2(love),1(slightly),4(offensive),1(slightly),1,complementary,notes,pictures,text,image,v2
+image_ (118).jpg,"TIME IS MONEY,MONEY IS POWER
+POWER CORRUPTS 
+ EVENTUALLY
+
+",6(hate),2(moderately),4(offensive),1(slightly),1,text dominant,money;power,time;money,text,text,v2
+image_ (3657).jpg,"WHAT IF FEMINIST
+ARE ACTUALLY MISOGYNIST TRYING TO MAKE WOMEN LOOK STUPID",7(surprise),2(moderately),4(offensive),1(slightly),0,,,,,,v2
+image_ (1400).jpg,"Gene Wilder
+has a posse",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (76).jpg,"Mom (tired and stressed)
+Me",2(love),2(moderately),2(expressive),0(non-offensive),1,complementary,mom;me,cat;dog,text,image,v2
+image_ (3400).jpg,"Never let your friends feel lonely
+Disturb them all the time",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1366).jpg,u ever sit down n think about ur friends n  how much they have impacted ur life and  how much they mean to u and u just...,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (711).jpg,"WEDDING MARRIAGE
+AW HELL NAH",6(hate),1(slightly),3(entertaining),1(slightly),1,complementary,marriage;wedding;hell,dextroversion;vertical;marriage,text,image,v2
+image_ (2266).jpg,"PICARD
+I'm sorry. I can't hear you over the sound of how awesome I  am.",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1649).jpg,"TRUMP OR HILLARY?
+TOP SOCKET OR BOTTOM SOCKET?",2(love),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1969).jpg,"10+ Hilarious Memes Of The Day 
+A Person who always disturbs you
+Is the person whi always loves you",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1994).jpg,"TAG SOMEONE SO THEY WILL HAVE TO UNLOCK THEIR
+PHONE AND LOOK AT THESE SEXY MINIONS BUTTS.
+Minion butts",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (69).jpg,"*Up *Rick Astley
+*You",3(anger),1(slightly),2(expressive),0(non-offensive),1,complementary,you,cat,text,image,v2
+image_ (2430).jpg,"WHEN YOU WAKE UP AND REMEMBRE
+YOU HAVE SCHOOL",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,seal,text,image,v2
+image_ (873).jpg,"WHEN YOU BURN YOUR PIZZA ROLLS IN THE OVEN
+TRIGGERED",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,image dominant,bulb,man,image,image,v2
+image_ (3117).jpg,"IF YOU THINK THE MORPHEUS MEME TALKING ABOUT THE WILLY WONKA MEME DISCUSSING 
+THE MICHEAL JACKSON MEME WOULD NOT SHOW UP
+YOU WERE MISTAKEN..",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (664).jpg,"My body is just a filter
+COFFEE GOES IN 
+SARCASM COMES OUT",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,filter,body,text,text,v2
+image_ (3234).jpg,"Couldn't we just lose our virginities again?
+Because I think, actually, mine's growing back",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3437).jpg,"FIRST,WE HAVE TO SMOKE THE CRACK TO SEE WHAT'S IN THE CRACK",5(fear),1(slightly),3(entertaining),0(non-offensive),1,text dominant,lie,life,text,text,v2
+image_ (2032).jpg,WAITING FOR A WONDER WOMAN MOVIE,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3190).jpg,"I DONT ALWAYS LISTEN TO COUNTRY MUSIC
+BUT WHEN I DO, I TURN IT DOWN WHEN I AM CLOSE",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2257).jpg,LET'S SEE WHAT THIS BITCH CAN DO,3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (277).jpg,I'm just FEELing A Bit MeLonCHOLY,4(sorrow),2(moderately),2(expressive),0(non-offensive),1,image dominant,human,watermelon,image,image,v2
+image_ (2481).jpg,YOU'RE TELLING ME YOU PAY MORE FOR FOOD WIEH FEWER CALORISE?,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1620).jpg,"I DONT ALWAYS MAKE MISTAKES
+BUT WHEN I DO ITS UNIVERSAL",2(love),1(slightly),3(entertaining),1(slightly),0,,,,,,v2
+image_ (2809).jpg,Extensive scientific research shows that this is the last image the human brain creates at the point of death. Could this be God himself?,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (978).jpg,CAN'T LOSE ANOTHER SUPER BOWL,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1575).jpg,COME AT ME BRO,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2717).jpg,"""I'd like it cooked well done,please""
+Waiter
+Gordon Ramsay",3(anger),2(moderately),2(expressive),0(non-offensive),1,complementary,waiter;Gordon Ramsay,cat;landline,text,image,v2
+image_ (3216).jpg,"PRESIDENT OBAMA JUST POSED FOR THE ""I'M DOING GREAT!"" PIC
+YOU'D PETTY POST AFTER A BREAKUP",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (131).jpg,"I HAS HAT
+Funny Rabbit Meme:Top 10 funniest rabbit memes-Love rabbits...",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,hat,cake,text,image,v2
+image_ (3290).jpg,"I TOLD MYSELF I'D BE PRODUCTIVE TODAY
+THE FACT YOU'RE REANING THIS RIGHT NOW DETRMINED THAT WAS A LIE",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2034).jpg,"DISCRIMINATION AGAINST WOMEN?JUST PROVES HOW MISOGYNISTIC THE PATRIARCHY IS!
+MENARE DISCRIMINATED AGAINST TOO?ALSO BLAME MISOGYNY.",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (52).jpg,"Tiny spider in the bathroom
+Dad",5(fear),1(slightly),2(expressive),0(non-offensive),1,complementary,dad;spider,bear;bear,text,image,v2
+image_ (3641).jpg,"did I do this right
+SOME LADY WITH A NICE NUTT
+ME
+MY GIRLFRIEND",7(surprise),1(slightly),1(interactive),0(non-offensive),1,complementary,me;some lady;my girlfriend,man;woman;woman,text,image,v2
+image_ (1234).jpg,"Charlie Chaplin invented the ""distracted boyfriend"" meme back in 1922",2(love),3(very),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (302).jpg,"Me when is see an opportunity to leave work early, I'm like...
+100+Funny Work Memes-Work Memes Collections",1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,me,dog,text,image,v2
+image_ (3158).jpg,"BACK IN MY DAY, WE NEVER WENT TO A BAR TO MEET WOMAN...
+WE WENT TO A KITCHEN",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (802).jpg,"LOOK THERE MY FRIEND
+NOW ALL SOHAI IKUT TREND PLAY THE 10 YEARS CHALLENGE AT FACEBOOK",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (411).jpg,"Men   Life Goals
+   VAGINAS
+Do not fall for that shit. This is close to that anyway.",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,vaginas;life goals,pit;car and money and apartment,text,image,v2
+image_ (2332).jpg,"FINALLY
+SYNTHETIC WATERMELON",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2379).jpg,When you see a relative who spotted you with your gf the other day.,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2621).jpg,"Checking...
+USERNAME HAS ALREADY TAKEN.
+*SIGH*
+THAT'S YOU!",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1154).jpg,"ONE DOES NOT SIMPLY TAKE THEIR HORSE TO THE OLD TOWN ROAD
+
+WITHOUT RIDING UNTIL YOU CAN'T NO MORE",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3333).jpg,MORPHEUS IS FIGHTING NEO!,7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3159).jpg,"I DON'T ALWAYS MAKE LISTS
+BUT WHEN I DO, THEY ARE THE BEST",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3578).jpg,I was looking for a Mr.Bean avatar for forum use.Did not expect this.,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (581).jpg,"A promise is a debt.
+Proverb",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,debt,promise,text,text,v2
+image_ (1511).jpg,You Just Got Meme'd,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (134).jpg,Please.My rabbit.He'svery sick,4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,rabbit,snail,text,image,v2
+image_ (3752).jpg,"IT'S CHRISTMAAS
+WHY SO SERIOUS?",3(anger),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (370).jpg,"Am I not turtley enough for the turtle club?
+Turtle,turtle",1(happiness),2(moderately),1(interactive),0(non-offensive),1,image dominant,turtle,baby,complementary,image,v2
+image_ (1108).jpg,"Chandler:You know what's weird?Donald Duck never wore pants.But whenever he's getting out of the shower,he always puts towel around his waist.I mean,what is that about?",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (930).jpg,OKAY,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3005).jpg,"ALL GOOD THINGS START WITH A 
+EXAMPLE: A DOCTOR, A LAWYER.",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1384).jpg,"ISIS ARE MUSLIM  TERRORISTS  
+ISIS ARE  CIA AGENTS  
+BOMB SYRIA! BOMB SYRIA! SO YOU'RE TELLING ME  
+THE WORLD'S MOST POWERFUL  
+ARMIES JUST CAN'T DEFEAT
+25.000 MEN IN TOYOTAS?",1(happiness),1(slightly),4(offensive),2(moderately),0,,,,,,v2
+image_ (2462).jpg,"Dosen't belive in Climate Change 
+Believes in Noah's Ark",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3589).jpg,"This is Bill.
+Bill is waiting in his car for his girlfriend.
+Bill doesn't get angry,because he knows his girlfriend is getting pretty just for him.
+Bill loves her.
+Be like Bill.",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3201).jpg,"Whenever I watch Titanic 
+I be like-
+Maybe it won't hit the iceberg this time
+Haha maybe Rouge won't die this time",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1254).jpg,"Two and a half Skrillion Dollars
+Silly Dr. Evil always dropping the bass",7(surprise),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (305).jpg,"WHEN A MAN TELLS A STORY
+WHEN A WOMAN TELLS THE SAME STORY",5(fear),1(slightly),4(offensive),1(slightly),1,complementary,utterance,track,text,image,v2
+image_ (991).jpg,"This is Bill.
+Bill has lots of opinions about different things. Bill knows that other people have their own opinions about things too.
+Bill doesn't think that everyone else is wrong just because their opinions aren't the same as his.
+Bill is smart.
+Be like Bill.
+This is Bill.
+Bill likes running,
+Bill doesn't post constant updates about it because his friends don;t actually care.
+Bill is smart.
+Be like Bill.",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (1810).jpg,"IT'S SIMPLE 
+WE LET CONFESSION BEAR KILL THE MALLARD INSANITY WOLF KILL CONFESSION BEAR",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3851).jpg,"DUMB GIRL IN MY CLASS:
+PEOPLE WITH DEPRESSION ARE DUMB WHU CANT THEY JUST BE HAPPY AND NOT WASTE MONEY ON MEDICINE",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3767).jpg,"GOING TO RELEASE A SELECT FLEET BUILD 
+FUCK YEAH!",4(sorrow),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2344).jpg,"GREAT GAME!
+NOW GTFO MY PROPERTY",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1299).jpg,I DON'T KNOW WHAT IS WRONG ABOUT BEING GERMAN AND AT THIS POINT I AM AFRAID TO ASK,5(fear),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (932).jpg,"You may pay the bills and feed me...
+But make no mistake human, I own this house and I own you.",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2472).jpg,"YOUR MOVE
+ROBOTS",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3166).jpg,"WHY SO SYRIA?
+syria tomahawk batman trump joker tswift",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (48).jpg,"Me,trying red panda memes
+Low effort karma
+Everything you can imagine is real.",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,me;low effort karma,raccoon;rock,text,image,v2
+image_ (548).jpg,"My friend:Hey look at that weird cloud!
+Me: ALIENS",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,aliens,cloud,text,image,v2
+image_ (3738).jpg,HIPSTER HITLER VAPED BEFORE IT WAS EVEN COOL,6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3403).jpg,"I'm going camping
+For the rest of my fucking life",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,image dominant,tent,watermelon,complementary,image,v2
+image_ (997).jpg,"A neutron walks into a bar and asks how much for a drink.
+The bartender replies
+""For you, No charge"".
+-Dr.Sheldon Cooper
+The Big Bang Theory",1(happiness),2(moderately),3(entertaining),0(non-offensive),1,text dominant,human,neutron,text,text,v2
+image_ (735).jpg,"MY MEME BATTERY LEVEL
+1%
+IS LOW",5(fear),1(slightly),3(entertaining),0(non-offensive),1,complementary,battery,the number of memes,complementary,text,v2
+image_ (672).jpg,"Friends: What's your plans for today?
+Me 
+Air conditioning",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,me;air conditioning,man;man,text,image,v2
+image_ (426).jpg,"THEY SAID I CLOUD BE ANYTHING
+SO I BECAME A CLOUD",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,cloud,human,complementary,complementary,v2
+image_ (671).jpg,"6. Or, share with a friend
+买不到口罩的只能帮你们到这里了
+In case the masks are out of stock",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,mask,bra,complementary,image,v2
+image_ (1386).jpg,"YOU  CONSTANTLY
+JUDGE OTHERS?
+TELL ME JUST HOW  
+PERFECT YOU ARE.",1(happiness),2(moderately),4(offensive),1(slightly),0,,,,,,v2
+image_ (3081).jpg,"OH SWEET!
+THIS WALL HAS FREE WIFI",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,wifi,shadow,complementary,image,v2
+image_ (2018).jpg,"DON'T SLEEP WITH THE FISHES
+RIDE THEM LIKE BITGHES!",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (539).jpg,How your girl looks when she's about to ask for something,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,your girl,cat,text,image,v2
+image_ (941).jpg,"CAPTAIN! WE'RE HEADING TOWARDS THE LIGHTHOUSE
+I know Broether",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2384).jpg,"THE DALIS COW I MILKED TO WIN IN UTTAR PRADESH
+WAS A BULL!",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (44).jpg,"PEOPLE WHO SORT BY NEW
+MY NEW DONALD DUCK MEMES
+Look at all those chickens",1(happiness),2(moderately),2(expressive),0(non-offensive),1,complementary,people;memes,mickey mouse;donald duck,text,image,v2
+image_ (2827).jpg,"Yeah,like the guy wearing this $4000 suit is going to make you a mouse with two buttons
+COME ON",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1251).jpg,PEOPLE KEPT CALLING ME AVERY BULLOCK FROM AMERICAN DAD NOOOO I TAKE MY JOB SERIOUSLY AND COULD KILL HIM IF I WANTED TO,7(surprise),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2591).jpg,"COME OUT WITH TECH THE PC HAD EIGHT MONTHS AGO
+CHARGE TWICE AS MUCH",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2522).jpg,"THAT FEELING WHEN YOU WAKE 
+AND YOU'RE NOT SPIDER-MAN ANYMORE",4(sorrow),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1616).jpg,"HAPPY FRIDAY EVERYONE
+MY BAD...I MEANT THURSDAY",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2604).jpg,"IT'S NOTHING PERSONAL, SUCCESS KID
+IT'S JUST BUSINESS",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1221).jpg,"traditional meme template
+me 
+the increased structural clarity of reading the meme left to right",2(love),3(very),3(entertaining),0(non-offensive),1,complementary,me;traditional meme template;increased structural clarity,man;woman;woman,text,image,v2
+image_ (608).jpg,"BEWARE OF...
+A WOLF IN SHEEP'S CLOTHING",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,sheep,wolf,complementary,complementary,v2
+image_ (1943).jpg,Sorry i can't today.My sister's friends mother's grandpa's brother's grandson's uncle's fish died and yes it was tragic!,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1930).jpg,AND MY BOW,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (182).jpg,"I'M NO EXPERT ON COVID-19
+BUT THIS IS THE CURE",1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,cure,man,text,image,v2
+image_ (2259).jpg,"My Android phone.
+Comes with a Data Plan.",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (1241).jpg,"AS DR. EVIL ALWAYS SAYS:
+FIRE THE ""LASER""",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (196).jpg,"Apple juice
+Android juice",1(happiness),1(slightly),4(offensive),1(slightly),1,complementary,Android,mosaic,text,image,v2
+image_ (3048).jpg,"WE'LL CAL THE FRANCHISE DOMINO'S PIZZA AND MAKE AN OFFER THEY CAN'T REFUSE...
+
+16 PARMESAN BREAD BITES FOR $1 AND 2-MEDIUM 2-TOPPING PIZZAS FOR $5.99 EACH",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3438).jpg,HEY GIRL I STILL HAVE A TONGUE,4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2613).jpg,"WIFE GOT DENTAL SURGERY
+CANT TALK FOR A WEEK
+PLAYING PEEK-A -BOO WITH MOM
+I CAN SEE HER",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2147).jpg,"SWIMMING WITH THE JELLIES
+RIGHTEOUS,RIGHTEOUS!!",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1475).jpg,HUMANS,3(anger),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3024).jpg,"that moment you realize 
+your girlfriend wants to play darksouls with you willingly",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1871).jpg,"I DON'T KNOW WHO YOU ARE, BUT I WILL FIND YOU AND I WILL KILL YOU.
+YOU'RE RIGHT, YOU DON'T KNOW WHO THIS IS.",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3256).jpg,"SHE LIKED MY PICTURE ON INSTAGRAM 
+SO L GUESS YOU COULD SAY THINGS ARE GETTIN' PRETTY SERIOUS",3(anger),2(moderately),4(offensive),1(slightly),0,,,,,,v2
+image_ (3655).jpg,"Hard to swallow pills
+Women actually do like nice guys,but you're probably not as nice of a guy as you think you are",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3703).jpg,*I lived bitch*,7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (987).jpg,"Bill is on CT.
+Bill is a car enthusiast.
+Bill doesn't hate HONDAs.
+Bill loves all kinds of cars.
+Bill is smart.
+Be like Bill
+@Car-Feels",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (2988).jpg,"final solution
+a new cologne by Adolf Hitler",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2320).jpg,"07/16/2018
+THE GOP HAS SURRENDERED TO RUSSIA",6(hate),1(slightly),4(offensive),1(slightly),1,image dominant,surrenderor,Donald Trump,image,image,v2
+image_ (1017).jpg,"Meets Justin Bieber
+Can't talk to him",4(sorrow),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1462).jpg,When my vegan gf leaves town,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (751).jpg,"My greatest treasure is, was, and always will be my family! We may not be perfect, but I love them with all my heart.",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,treasure,family,text,text,v2
+image_ (647).jpg,This is how I see the new iPhone,6(hate),1(slightly),4(offensive),1(slightly),1,image dominant,kidney,iphone,image,image,v2
+image_ (1918).jpg,"The Lord of the Rings
+My Social Life",7(surprise),1(slightly),2(expressive),0(non-offensive),1,complementary,the lord of the rings;my social life,woman;woman,text,image,v2
+image_ (2347).jpg,"I'M NOT A RACIST.
+RACISM IS CRIME AND CRIME IS SOMETHING FOR BLACK PEOPLE.",6(hate),1(slightly),4(offensive),1(slightly),1,text dominant,crime,racism,text,text,v2
+image_ (1383).jpg,"You're vegan? But how do you get enough  protein? 
+What, like it's hard?",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1532).jpg,"""HEYY TEACHER!""
+""CAN I GET ANOTHER ANSWER SHEET?!""",4(sorrow),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (2177).jpg,"I DON'T ALWAYS GET MY NAMES MISTAKEN
+BUT WHEN I DO I KILL THE GUY I'M CONFUSED WITH",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1075).jpg,1 hour into my diet...,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2885).jpg,"WHAT RAIDER FANS SEE...
+WHAT THE WORLD SEE'S..",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2662).jpg,"SURE,I'LL HOLD
+GO AHEAD AND FINISH ORDERING YOUR NUMBER THREE WITH CHEESE...I HAVE NOTHING BETTER TO DO...
+",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2357).jpg,"Once you go Black you never go Back
+I AFRICA
+I'M NOT A RACIST MY SHADOW IS BLACK",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2596).jpg,"This Is The Son Of A Syrian Immigrant
+Steve Job's father would be allowed to enter the United States today.",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2829).jpg,"I DON'T ALWAYS LAUNCH ROCKETS
+BUT WHEN I DO THEY CRASH AFTER A MINTUE",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (273).jpg,"You won't get scurvy with me!
+Naval Orange",1(happiness),1(slightly),2(expressive),0(non-offensive),1,image dominant,human,orange,image,image,v2
+image_ (2754).jpg,"I WANT YOU ON MY SIDE OF THE WALL
+To:
+From:",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (505).jpg,"NEW POTENTIAL CUSTOMERS
+YOUR ORGANIZATION
+YOUR LOYAL CUSTOMERS",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,organization;potential customers;loyal customers,man;woman;woman,text,image,v2
+image_ (3516).jpg,my life is that episode of Friends where Ross drinks all those margaritas & keeps tellinh everyone that hes fine when he clearly isn't fine,1(happiness),1(slightly),2(expressive),0(non-offensive),1,text dominant,episode,life,text,text,v2
+image_ (2575).jpg,"WHO WANTS PIZZA ROLLS
+AFTER THE GAME?
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (774).jpg,Unity is Strength,2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,strength,union,complementary,complementary,v2
+image_ (3901).jpg,"IMGUR, FIX THE MEME GENERATOR ALREADY AND FIRE THAT INTERN THAT KEEPS BREAKING STUFF",3(anger),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (532).jpg,Me after reading a mean reddit comment,4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,me,cat,text,image,v2
+image_ (3970).jpg,"GIMME TAHT CAPRI SUN
+BITCH IM THIRSTY",3(anger),1(slightly),1(interactive),1(slightly),0,,,,,,v2
+image_ (738).jpg,"ME BEFORE COFFEE
+ME AFTER COFFEE",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,me,horse,text,image,v2
+image_ (2849).jpg,"How I hug my mom vs. how I hug my girlfriend
+Good morning good morning-Kun",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (349).jpg,A pure-bread,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,image dominant,bread,dog,complementary,image,v2
+image_ (2279).jpg,"FRYING TURKEY THIS WEEK 
+ME TOO",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (486).jpg,"IF CHOCOLATE IS THE ANSWER, WHO CARES WHAT THE QUESTION IS",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,answer,chocolate,text,complementary,v2
+image_ (3820).jpg,"I AM NOT A COFFEE ADDICT,I'M JUST A LITTLE OVER ATTACHED TO IT
+THAT'S ALL.",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2120).jpg,"WHAT IF I TOLD YOU 
+BAD LUCK BRIAN MEMES ARE DOCUMENTARIES",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (391).jpg,"Angry BBQ
+hates winter",3(anger),3(very),2(expressive),0(non-offensive),1,complementary,human,BBQ,complementary,complementary,v2
+image_ (3189).jpg,"When you are a feminist and somebody tries to insult you by telling you ""with these ideas no man will ever want to marry you""
+YOU HAVE NO POWER HERE
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2504).jpg,I'M ON THE RIGHT TRACK!,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (281).jpg,Sometimes you just HaVe toy PICK yourself UP and CaRRy On...,2(love),1(slightly),2(expressive),0(non-offensive),1,image dominant,human,orange,image,image,v2
+image_ (3341).jpg,"LIAN
+KINESSON",1(happiness),1(slightly),4(offensive),1(slightly),1,complementary,kneeson,man,complementary,text,v2
+image_ (1614).jpg,"AMERICA WHEN 
+THE PENTAGON PAPERS LEAD TO WPA",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3020).jpg,"NOT STANDING FOR OUR ANTHEM
+PLEASE LEAVE OUR COUNTRY",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1174).jpg,"SORRY I FORGOT TO
+CONGRATULATE YOU ON
+YOUR BIRTHDAY,SO
+HERE'S DEADPOOL WITH A...
+CHIMICHANGA!",4(sorrow),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (3672).jpg,I FUCKING LOVE MY GIRLFRIEND!!,3(anger),3(very),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3515).jpg,"Scarface Remark Starring leonardo DiCaprio And Sofis Vergara Announced for 2017
+scarface 2017 thoughts",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2154).jpg,"I'M NEVER GONNA DRINK AGAIN!!
+OH LOOK,ALCOHOL!!",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (203).jpg,"My doors is always open,but i shall never drag you through it.
+My doors is always open for you but,I will never drag you inside.The door is my heart and inside is my life.",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,door,heart,complementary,text,v2
+image_ (779).jpg,"GOOD MORNING, LOVE.
+CAUTION:CONTENTS HOT",2(love),1(slightly),2(expressive),0(non-offensive),1,image dominant,human,coffee,image,image,v2
+image_ (35).jpg,"ME:IS THAT A DUCK
+MY BRAIN:Well yes, but actually no",1(happiness),1(slightly),2(expressive),0(non-offensive),1,image dominant,duck,banana,complementary,image,v2
+image_ (3251).jpg,"PERSECUTES GAYS
+ENTERS ANOTHER GOUNTRY THROUGH THE BACK DOOR",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2584).jpg,"""Linkin Park songs over DBZ clips.""",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3743).jpg,"hits blunt
+why don't...why don't we just attack the whole Europe at the same time",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1804).jpg,"MICHAEL JACKSON BECOMES A WHITE PERSON AND NO ONE BATS AN EYE;
+RACHEL DOLEZAL BECOMES BLACK, AND EVERYONE LOSES THEIR MINDS",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (1694).jpg,"""The reason people mistrust Hillary Clinton is because they're paying attention""-Covernor Mike Pence
+Thank you Mike!",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3967).jpg,"Tony looks on in terror as Thanos unzips his pants, revealing two more Infinity Stones",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2431).jpg,"In a one horse open
+GAYYYY",1(happiness),1(slightly),3(entertaining),1(slightly),0,,,,,,v2
+image_ (145).jpg,"me 
+me when dove asks adder if she's a cannibal",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,complementary,me,monkey,text,image,v2
+image_ (1103).jpg,"ROSS DIDN'T GET THE ANNULMENT.WE ARE STILL MARRIED
+IT WASN'T MY BEST DECISION,BUT I COULDN'T FACE MY ANOTHER FAILED MARRIAGE
+AT WHAT POINT DID YOU THINK THIS WAS A SUCCESSFUL MARRIAGE",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (507).jpg,The look I give my friends when they say they don't want to get dessert,6(hate),1(slightly),3(entertaining),0(non-offensive),1,complementary,i,hippo,text,image,v2
+image_ (2291).jpg,JUST PUTIN ON MY GLASSES,6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2938).jpg,"MOTHER OF HUMANS?
+TOO MAINSTREAM.",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2867).jpg,"When the past haunts you, remember:you can only turn your life around in the present.",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1296).jpg,"CHIVALRY WHEN SHE LIKES IT
+SEXIST WHEN SHE DOESN'T",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (41).jpg,,1(happiness),2(moderately),3(entertaining),0(non-offensive),1,image dominant,duck,banana,image,image,v2
+image_ (1708).jpg,NOT ALL HEROES WEAR CAPES,3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (16).jpg,A pure-bread,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,bread,dog,text,image,v2
+image_ (3712).jpg,"friend:hey can i copy your music theory homework
+me:ya just change it up a bit so it's not too obvious that you copied
+friend:ok",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3368).jpg,when he flexes every muscle in his body&his eyes roll into the back of his head as he nuts inside you.,3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3673).jpg,"BOYFRIEND SAYS 'EXCUSE ME' TO GIRL IN CLUB
+""WHO IS SHE?""",4(sorrow),2(moderately),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (2781).jpg,"WHY CAN'T THEY DRAW CARTOONS LIKE THE ANIMATED SERIES FROM THE 90'S?
+I MEAN,LOOK AT THAT ARMOR...",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1065).jpg,WHEN YOUR CAT WATCHES TOO MUCH FOOD NETWORK,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3211).jpg,"ANCIENT WEAPONS
+ARE NO MATCH FOR A GOOD BLASTER AT YOUR SIDE,KID.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2620).jpg,"WHAT DO YOU MEAN 
+THE LAMINATOR IS BROKEN?!",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3413).jpg,Every time I see a security camera,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,I,Mr.Bean,text,image,v2
+image_ (3098).jpg,"DID YOU JUST FART?
+BECAUSE YOU BLEW ME AWAY",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (764).jpg,,2(love),1(slightly),3(entertaining),0(non-offensive),1,image dominant,human,lemon,image,image,v2
+image_ (2156).jpg,"RARE VIEW OF CRUSH
+DABBING ON EM",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2752).jpg,"IS CALLED A RACIST
+PROVIDES JOBS FOR MEXICANS
+Trump meme",3(anger),2(moderately),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (1130).jpg,WON THE WORLD SERIES OF POKER USING POKEMON CARDS,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1210).jpg,"PUTIN: U CRYING?
+LEO: YES.
+PUTIN: I SAID ""UKRAINE"".",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (943).jpg,he's like a fully evolved pokemon,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1425).jpg,"When you marry a Latina you  get Wife, nurse, chef, a ride or  die and a private investigator all  one",2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (296).jpg,"Con Law Professor
+A Historical Tangent",1(happiness),2(moderately),3(entertaining),0(non-offensive),1,complementary,a historical tangent;con law professor,laser dot;cat,text,image,v2
+image_ (2133).jpg,The most amazing thing about Finding Dory is how they managed to put a receding hairline on a fish,7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1903).jpg,"I had fun once
+It was awful.",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2015).jpg,8-YEAR -OLD WINS VICTORY FOR GENDER EQUALITY IN CHILDREN'S BOOKS,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2163).jpg,"When nobody is making finding nemo memes
+[Gerald Intensifies]
+*Sad retarded seal noise*",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (856).jpg,"BARNEY STINSON'S TOTALLY AWESOME HARRY POTTER PICK UP LINES
+HAVE YOU HEARD OF PLATFORM 9 AND 3/4? WELL, I CAN THINK OF SOMETHING ELSE WITH THE EXACT SAME MEASUREMENTS...",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (350).jpg,"""Are you hungry?""
+Me:",4(sorrow),1(slightly),2(expressive),0(non-offensive),1,complementary,me,duck,text,image,v2
+image_ (3697).jpg,"MY FACE WHEN
+SOMEONE TELLS ME THEY DONT HAVE THE TIME TO WATCH GOT",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1988).jpg,DEAR offices I HVAE A LIST OF PEOPLE in keep in my freezer,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3966).jpg,yes i really love thor and loki,1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3726).jpg,"I'm Steve Harvey and you're watching Cartoon Network!
+Lmao..incorrect! Clearly that's Nickelodeon",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2171).jpg,"I GIVE YOU METAL
+FOR SMELLING SOO GOOD",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (75).jpg,"Teacher
+Things she didn't explain during the lessons
+Test",6(hate),3(very),2(expressive),0(non-offensive),1,complementary,teacher;test,cat;food,text,image,v2
+image_ (1739).jpg,"mexican hitler
+why do people call me hitler",7(surprise),2(moderately),4(offensive),1(slightly),0,,,,,,v2
+image_ (3102).jpg,"""Sometimes good guys gotta do bad things to make bad guys pay!""",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2668).jpg,"HOW IN THE HELL...
+DID ENGINEERS OF THE FUTURE..
+FORGET SEATBELTS AND AIRBAGS?",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (258).jpg,BEST FISHES ON YOUR BIRTHDAY,1(happiness),1(slightly),2(expressive),0(non-offensive),1,text dominant,wishes,fishes,text,complementary,v2
+image_ (1859).jpg,"BEST CHOCOLATE BAR
+EVER!!!!",2(love),2(moderately),3(entertaining),0(non-offensive),1,complementary,chocolate,wall,complementary,image,v2
+image_ (870).jpg,"Swarkles
+barney_stinson_offical
+Like and comment if you love.
+And even more if you don't
+like_a_suit",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1785).jpg,"LOL
+STEALTH
+Bitch, please.",5(fear),3(very),2(expressive),1(slightly),1,image dominant,goose,tent,image,image,v2
+image_ (1813).jpg,"FANS:
+WHY ARE YOU USING JOKER FOR EVERY MEME IN FACEBOOK?
+ADMIN:
+ONLY THOUGH JOKER CAN YOU EXPRESS HARD HITTING TRUTH.
+Let's put smile on the comment, if you like our joker memes:)",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (37).jpg,,1(happiness),2(moderately),3(entertaining),0(non-offensive),1,image dominant,duck,banana,image,image,v2
+image_ (3995).jpg,"Creat a hashtag for this
+""NO TIME TO EXPLAIN, GRAB ALL THE HELICHRYSUM YOU HAVE AND HOP IN THE CAR!!!""",3(anger),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (471).jpg,"My Patience
+David Sullivan",3(anger),1(slightly),2(expressive),0(non-offensive),1,complementary,patience;David Sullivan,ballon;hand,text,image,v2
+image_ (1940).jpg,SUMMER:Hair gets lighter.Skin gets darker.Water gets warmer.Drinks gets colder.Music gets louder.Night gets longer.Life gets better.,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2014).jpg,"NO ANIMALS WERE HURT IN THE MAKING OF THE MOVIE
+ONLY 800 ANIMATORS WERE",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2925).jpg,I GOT MEMES,7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1550).jpg,IF MONDAY MORNING WAS A PERSON,4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,boy,monday morning,complementary,text,v2
+image_ (1980).jpg,"When your parents told you the divorce wasn't your fault,they lied.",3(anger),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3856).jpg,"The only good thing about going to the recent page, is seing the few good memes before everyone else does.
+Not really sure if it's that much win..",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (286).jpg,"PEPE THE FROG
+TWITTER
+GRUMPY CAT",1(happiness),2(moderately),2(expressive),0(non-offensive),1,complementary,twitter;pepe the frog;grumpy cat,man;woman;woman,text,image,v2
+image_ (2718).jpg,"""These kids today are always on their phones""
+I now present to you this picture of a stereotypical teenage girl from 1956",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (598).jpg,"PE CE
+A
+W R",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,peace,pigeon,text,image,v2
+image_ (761).jpg,"EDUCATION
+THE KEY TO SUCCESS",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,key,education,text,text,v2
+image_ (1193).jpg,"1st time 2nd time
+3rd time 4th time
+When the teacher sends you out of the class.",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1132).jpg,Chuck Norris can lift up a chair with one hand...While he's sitting on it...,2(love),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1771).jpg,"YOUR WISH WORKED.
+I CAN'T LIE 
+IF I KEEP MAKING THIS FACE WILL IT GET STUCK THAT WAY?
+ UH UH!
+IN FACT SOME PEOPLE MAKE A GOOD LIVING THAT WAY.",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3678).jpg,"me
+my toxic girlfriend",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,me;my toxic girlfriend,kid;cactus,text,image,v2
+image_ (1055).jpg,I THOUGHT YOU SAID IT WAS GOLD OUT HERE I FEEL FINE,7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2869).jpg,"HOW MANY USERS WOULD FACEBOOK PROTECT
+IF FACEBOOK COULD PROTECT USERS",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3119).jpg,"BEST OF 2017
+(SOFAR)",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (114).jpg,"TO THE MOON 
+Time to buy is now!",2(love),2(moderately),2(expressive),0(non-offensive),1,complementary,moon,dog,complementary,image,v2
+image_ (2775).jpg,"SERVE SAYS
+I'M FROM X MEN",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (280).jpg,"U thot i was fruit but I am doggo
+Bamboozled again",1(happiness),2(moderately),1(interactive),0(non-offensive),1,image dominant,banana,dog,image,image,v2
+image_ (1890).jpg,Liam Approves!,2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (84).jpg,"Exam
+Corona
+Student
+PS",5(fear),1(slightly),2(expressive),0(non-offensive),1,complementary,Corona;Student,cat;mouse,text,image,v2
+image_ (3296).jpg,IT'S LOGIC,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2951).jpg,"THESE BLUEPRINTS DECLARE THE ANATOMY OF ALL ANIMALS TO OF ""RHINO""DESCENT. KEEP THEM SAFE. YOU MUST.",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (859).jpg,"*bad drawn table*
+That Awkward Moment when you are the last single man in your group
+I DON'T GET IT.",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1856).jpg,"When Kim Jong Un nukes Japan and destroys anime forever
+What can I say except you're welcome?",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2861).jpg,"She gets the house
+He gets the dogs
+Worst divorce ever!!!",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3477).jpg,SMASH THAT LIKE BUTTON FOR ULTRA RARE GOLDEN PEPE,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2176).jpg,"POOR PEOPLE?
+BUT I'VE NEVER HEARD OF THAT POKEMON!",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1078).jpg,My friend's cat had surgery and now he has no pants,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3493).jpg,"STOP THE RACISM...
+WE WERE ALL WHITE ONCE...",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3990).jpg,Mr. Bean: NBA Edition! Credit-Alfred Justin Montoya,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (746).jpg,"THE PARTY OF HATE 
+DEMOCRAT
+THINK ABOUT THIS 
+THE NEXT TIME YOU VOTE",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,democrat,donkey,complementary,image,v2
+image_ (3487).jpg,"WHAT DO WE SAY TO THE GOD OF LONG TERM RELATIONSHIPS?
+NOT TODAY",4(sorrow),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (2633).jpg,"SCHOOLS OUT FOR SUMMER!
+AAAAAAAAND ITS SEPTEMBER",5(fear),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1659).jpg,"SAYS""BLACK LIVES MATTER""
+WHILE RAISING FUNDS FROM PRIVATE PRISON LOBBYISTS",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3656).jpg,when sexuality can only be shown in an effort to boost capitalism either through satisfaction or goods and if there isn't a consumer value that follows cis white male needs it is immedistely demonized,1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (871).jpg,"""A lie is just a great story that someone ruined with the truth.""-Barney Stinson",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,text dominant,story,lie,text,text,v2
+image_ (164).jpg,"Honesty is a very expensive gift, Don't expect it from cheap people.",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,gift,honesty,text,text,v2
+image_ (379).jpg,"me
+the hole in my heart sad cat memes
+Kitty memes",4(sorrow),3(very),2(expressive),0(non-offensive),1,complementary,me;hole in heart;sad cat memes,cat;cup;beer,text,image,v2
+image_ (1097).jpg,when you want to get in shape for summer but life is hard,6(hate),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,cat,text,image,v2
+image_ (1431).jpg,"My boyfriend isn't allowed to  have candles on his  birthday cake. 
+INSTAGRAMCOLVIABOSSCHICK  
+Wtf are you wishing for? All  your dreams came true  
+when you met me.",4(sorrow),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (262).jpg,I FOUND GRANNY SMITH,6(hate),3(very),4(offensive),2(moderately),1,complementary,granny,apple,text,image,v2
+image_ (2128).jpg,HAPPY BIRTHDAY BRIAN!,1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2943).jpg,"-I SIGNED THE PATRIOT ACT
+-SIGNED THE NDAA
+-DIDN'T STOP THE STUPID WAR ON DRUGS AND TERROR
+-STARTED EVEN MORE WARS
+-DIDN'T CLOSE GUANTANAMO 
+-16 TRILLION DOLLAR DEBT
+-WAS FUNDED BY GOLDMAN SACHS AND JP MORGAN...YET YOU VOTED FOR ME AGAIN
+still have trouble understanding why they call you sheeple?",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (658).jpg,INHALE THE GOOD SHIT EXHALE THE BULLSHIT,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,lung,tree,complementary,image,v2
+image_ (898).jpg,"PH.D IN ELECTRICAL ENGINEERING
+MADE THE WORLD LAUGH WITHOUR SAYING A WORD",2(love),3(very),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (368).jpg,"Brother?
+15 Hilarious Turtle Memes-I
+Can Has Cheezburger?",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,image dominant,turtle,pineapple,image,image,v2
+image_ (499).jpg,IF 2020 WAS A DELI SANDWICH,6(hate),1(slightly),4(offensive),1(slightly),1,text dominant,sandwich,22,text,text,v2
+image_ (3298).jpg,"I don't know if you got any of that...
+But l'd really like a copy.",6(hate),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1306).jpg,"ONLY RESPECTING
+WOMEN YOU'RE
+ATTRACTED TO
+ISN'T RESPECTING WOMEN",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1608).jpg,"ASK YOURSELF...
+WHAT WOULD HARVEY DO?",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (228).jpg,I'M GUESSING THIS FLOWER IS A MALE,1(happiness),1(slightly),2(expressive),1(slightly),1,complementary,male,flower,text,complementary,v2
+image_ (1989).jpg,"gender is a complex issue...
+...lucky theirs only two!",2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,issue,gender,text,text,v2
+image_ (3855).jpg,"WHO THE HELL...
+HAS HAIR LIKE THAT IN A ZOMBIE APOCALYPSE?",7(surprise),1(slightly),2(expressive),1(slightly),0,,,,,,v2
+image_ (376).jpg,"This new meme format
+People who sort by new",1(happiness),1(slightly),5(other),0(non-offensive),1,complementary,meme format;people,poker;cat,text,image,v2
+image_ (1292).jpg,What if I told you you aren't a true feminist unless you're intersectional,7(surprise),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (1927).jpg,"Person:The Lord of the Rings Extended Editions are over 12 hours longs.I can't watch all of them in one sitting.
+Me:There are few who can",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2378).jpg,"ME TO MR.PENN:ILL MAKE UM SCHOOL APPROPRIATE
+ME TO ME:LOOK AT RACIST MEMES",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2676).jpg,"YOU BETTER PRAY
+FOR ALL THOSE POOR STARVING KIDS IN THIRD WORLD COUNTRIES.THEY DESERVE OUR ASSISTANCE",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (656).jpg,"THEY SAY THE EYES ARE THE WINDOWS TO THE SOUL
+BUT NOT MY EYES",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,text dominant,window,eyes,text,text,v2
+image_ (519).jpg,Saturday,1(happiness),2(moderately),3(entertaining),0(non-offensive),1,complementary,Saturday,rainbow,text,image,v2
+image_ (2500).jpg,"""loyalty is a two way street. if i'm asking for it from you, you're getting it from me""-harvey specter",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,two way street,loyalty,text,text,v2
+image_ (1689).jpg,"Putin has a slogan too...
+""Make Russia Great Agian!"" 
+TEANDERTHAL PARTY
+Crooked Hillary, Crooked Hillary, Crooked Hillary, Crooked Hillary!",1(happiness),1(slightly),4(offensive),0(non-offensive),1,image dominant,puppet,Donald Trump,image,image,v2
+image_ (3042).jpg,"SOLAR PANELS...
+ARE SO 3400 B.C.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (191).jpg,"The 1% of germs
+Me after washing my hands",6(hate),1(slightly),2(expressive),0(non-offensive),1,complementary,me;germs,Spider-Man;monster,text,image,v2
+image_ (2868).jpg,"Types of Headache
+Migraine Hypertension
+Stress Minion memes on Facebook",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1104).jpg,dudu you gotta rearrange your bubles,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2888).jpg,"CHUCK NORRIS HAS A GRIZZLY BEAR CARPET IN HIS ROOM.
+IT'S NOT DEAD,IT'S JUST AFRAID TO MOVE.",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3176).jpg,"EXPECTED TO BUY MY BROTHER'S GIRLFRIEND A CHRISTMAS PRESENT 
+BUT I HATE HER WITH ALL MY HEART",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (908).jpg,U CANT SEE ME.....IF O KNOW WHAT I MEAN,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2008).jpg,"THEY SAID I FIGHT LIKE A GIRL
+I TOOK THAT AS A COMPLIMENT",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1260).jpg,"give me the keys
+I'm fine!",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (688).jpg,HOW ITALIANS FIGHT CORONA VIRUS,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,mask,pizza,text,image,v2
+image_ (736).jpg,"Me
+Battery
+eat battery",6(hate),1(slightly),3(entertaining),0(non-offensive),1,complementary,me;battery,Patrick Star;food,text,image,v2
+image_ (601).jpg,peace was never an option,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,peace,pigeon,text,image,v2
+image_ (1079).jpg,THEY HAVEN'T NOTICED......YET,1(happiness),1(slightly),3(entertaining),1(slightly),1,complementary,dog,cat,text,image,v2
+image_ (221).jpg,"THIS COULD BE US
+BUT YOU CAN'T KEEP UP WITH MY WELRONESS",1(happiness),1(slightly),2(expressive),0(non-offensive),1,image dominant,bird,man,image,image,v2
+image_ (3381).jpg,"IS DISREGARDED BY REDDIT AS A NEW GRUMPY MEME
+SWELL",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1153).jpg,"KANYE WEST???
+
+SORRY NEVER HEARD OF HER...",6(hate),1(slightly),2(expressive),1(slightly),0,,,,,,v2
+image_ (2026).jpg,The face you make when they are chanting 'USA' and you can't join in because you don't know how to spell it!,4(sorrow),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1960).jpg,"DEAR SLUUP,
+I'm sorry i hated you when i was a young kid.Right now i love you very much and i cherish every moment with you.",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (551).jpg,"WHEN YOU'RE SO PEACH
+YOU BECOME; THE PEACH",6(hate),1(slightly),4(offensive),1(slightly),1,image dominant,peach,Donald Trump,image,image,v2
+image_ (2645).jpg,"INFORMATION TECHNOLOGY
+EVEN HOMER CAN FIGURE IT OUT",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (592).jpg,"This is your brain.
+This is your brain on FOXNNews.
+Any Questions?",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,your brain,egg,text,image,v2
+image_ (3528).jpg,NEXT TIME YOU TAKE MY NOSE,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (395).jpg,"Schaols Reeding substitute teachers this year
+Any potential substitute teacher",6(hate),1(slightly),2(expressive),0(non-offensive),1,complementary,teacher;schools,dog;hand,text,image,v2
+image_ (2258).jpg,"PICARD MEMES
+FINALLY",1(happiness),2(moderately),2(expressive),2(moderately),0,,,,,,v2
+image_ (387).jpg,"Happy Pi Day!
+Today's pie day.",1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,pie,snow,text,image,v2
+image_ (611).jpg,"GOOD MORNING 
+incredib L e
+       w O nderful
+attracti V e
+     per E ct",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,love,rose,text,image,v2
+image_ (211).jpg,"Me hanging out with my closest friend
+ANXIETY",4(sorrow),2(moderately),2(expressive),0(non-offensive),1,text dominant,friend,anxiety,text,text,v2
+image_ (2601).jpg,"GOES TO SCHOOL WITH 15 POGS
+COMES HOME WITH 100",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3962).jpg,9 Year olds seeing others doing the 10 yeaars challenge,4(sorrow),3(very),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (322).jpg,I SHOULD RUN FOR,4(sorrow),1(slightly),2(expressive),0(non-offensive),1,image dominant,Donald Trump,cat,image,image,v2
+image_ (3226).jpg,"I DON'T UNDERSTAND COMPUTERS 
+BUT I HAVE CANCER, SO YOLO",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3191).jpg,"AND THAT'S HOW MAFIA WORKS
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (750).jpg,"Skyr
+Me
+Greek Yogurt",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,me;skyr;greek yogurt,man;woman;woman,text,image,v2
+image_ (1304).jpg,It was never a dress,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1161).jpg,I'm pretty sure the fish just jumped out of the water to be with him.,2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1796).jpg,When you find all the special weapons in a RPG,1(happiness),3(very),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1028).jpg,He ate the cat food again.....,3(anger),3(very),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2693).jpg,"GETS FIRST BOYFRIEND
+LOSED HIM ON THE TITANIC",4(sorrow),3(very),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (973).jpg,If any racist doesn't want Harriet Tibman on the $20 bill just give them to me. Ill take them off your hands.,1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (785).jpg,,6(hate),1(slightly),4(offensive),1(slightly),1,image dominant,cash,cow,image,image,v2
+image_ (3203).jpg,"LIAM FUCK OFF 
+ILL GET YOUR FAMILY FIRED FROM THAT SWEAT SHOP!?",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2699).jpg,"I DON'T ALWAYS USE TITANIC JOKES
+BUT WHENI DO, IUSE THEM TO BREAK THE ICE",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2038).jpg,"DOES ANYONE ELSE WISH
+WE COULD TRADE THESE 3 PEOPLE
+TO GET THESE 3 PEOPLE BACK?",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (3843).jpg,the two people who like my club penguin memes,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2433).jpg,"HOW L ROLL OUT OF BED
+IN THE MORNING
+",7(surprise),1(slightly),3(entertaining),0(non-offensive),1,complementary,i,seal,text,image,v2
+image_ (1125).jpg,I EAT SOUP WITH CHOPSTICKS,1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1520).jpg,When Gery Worm and Missandei roll up into Winterfell,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (146).jpg,"Me talking about escape rooms
+My friends",5(fear),2(moderately),2(expressive),0(non-offensive),1,complementary,me;my friends,monkey;girl,text,image,v2
+image_ (2625).jpg,"NEVER SPOKEN A WORD IN HIS CAREER
+HAS THE MOST WATCHED CHANNEL ON YOUTUBE",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3867).jpg,"pop-tarts
+me 
+all of my problems",1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,pop-tarts;me;all of my problems,submarine;man;water,text,image,v2
+image_ (3926).jpg,"""Do you want to spend the rest of your life selling sugared water or do you want a chance to change the world?""",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (1107).jpg,"OH.MY.GOD!
+CHAND-LER BING!",7(surprise),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3292).jpg,"The face you make when
+You didm't pay the electric bill",3(anger),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (327).jpg,"Scientist:Explaining importance of good sleep
+Me at 3 am watching him explain:",1(happiness),1(slightly),4(offensive),1(slightly),1,complementary,me,mom,text,image,v2
+image_ (2536).jpg,"LET ME TELL YOU
+WHY THATS BULLSHIT",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (510).jpg,Sexual touch is the dessert of married life!,2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,dessert,sexual touch,text,text,v2
+image_ (3141).jpg,Mr.Bean+Voldmort=,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3603).jpg,"JOHNSON,I HEARD YOU SPENT ALL DAY LOOKING AT BIRDS OUTSIDE THE WINDOW
+GOOD WORK JOHNSON",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1892).jpg,"Liam Neeson accepted the role of Qui-Gon before reading any of the scrip for his character
+I would've to
+-starwars cool nice fun like me follow",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (810).jpg,When you wakeup and read the messages you sent actual family members instead of just friends while drunk,5(fear),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,cat,text,image,v2
+image_ (85).jpg,"i hope this one isn't toxic
+cute boy",2(love),2(moderately),2(expressive),0(non-offensive),1,complementary,cute boy,apple,text,image,v2
+image_ (365).jpg,Yo why tf my turtle barking lmao,1(happiness),1(slightly),2(expressive),0(non-offensive),1,complementary,turtle,dog,text,image,v2
+image_ (1013).jpg,"HOW MY FRIENDS AND I FEEL ADTER
+A LORD OF THE RINGS TRILORY MARATHON",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (795).jpg,MY BIG HEAD IS FULL OF WISDOM,2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,wisdom,head,text,text,v2
+image_ (1666).jpg,"WOULD YOU SUPPORT TRUMP
+IF HE PICKED HIS FRIEND HILLARY FOR HIS VICE PRESIDENT?",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1460).jpg,"i'm like dropping hints that I'm interested in marrying her
+I'm interested in marrying you",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1358).jpg,"WHEN YOUR HAVING FUN WITH  
+VOUR COUSINS  
+AND YOUR MOM SAYS GET READY  
+WE I FAVING IN 30 MINUTES",4(sorrow),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3115).jpg,"memes about self hatred
+memes about loving myself and all my friends",2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1548).jpg,WHEN MY FANS CRY I DRINK THEIR TEARS,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3078).jpg,"ORIGINAL
+THE BETRAYAL
+THE SPLIT
+THE PAYBACK",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3799).jpg,"COME ON, BABY
+BLOW ME UP",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1639).jpg,Upside down Mr.Potato Head looks exactly like Steve Harvey,1(happiness),2(moderately),3(entertaining),1(slightly),0,,,,,,v2
+image_ (3464).jpg,MEANWHILE AT FOSTERS HOME FOR IMAGINARY FRIENDS,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2864).jpg,"Battlefield 1
+ME
+Infinite warfare",1(happiness),1(slightly),4(offensive),0(non-offensive),1,complementary,me;battlefield 1;infinite warfare,man;woman;woman,text,image,v2
+image_ (1977).jpg,"WHEN I TEXT YOU IT MEANS I MISS YOU.
+WHEN I DON'T TEXT YOU IT MEANS I'M WAITING FOR YOU TO MISS ME.",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2352).jpg,"Normkie:""Your meme's are racist and offensive,l'm unfollowing""
+Me:""take this on your way out""
+nigger",3(anger),1(slightly),4(offensive),2(moderately),0,,,,,,v2
+image_ (3638).jpg,"""Evvery next level of your life will demand a different you."" 
+-Leonardo DiCaprio",7(surprise),1(slightly),3(entertaining),0(non-offensive),1,complementary,struggle,wall,text,image,v2
+image_ (1072).jpg,"MONDAY. FRADAY!
+Let's purrtend it's Friday.#cats#monday #friend #gameface #catlover",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2757).jpg,"HE CAME IN LIKE A WRECKING BALL
+DONALD TRUMP FOR PRESIDENT 2016",3(anger),2(moderately),4(offensive),2(moderately),0,,,,,,v2
+image_ (3497).jpg,"AND THE WINNER IS..
+HILLARY CLINTON!",1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3274).jpg,"""BIG-BONED""
+We love what our fans are doing with the Dr Evil meme.Gym Memes",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2841).jpg,ILAUGHS IN PATRIARCHAL MISORYNYJ,1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (793).jpg,"""Intelligence is the Torch of Wisdom""",2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,torch of wisdom,intelligence,text,text,v2
+image_ (2195).jpg,"TODAY I PASSED A MILESTONE 
+10 YEARS CIGARETTE FREE",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (894).jpg,am i perfect now?,2(love),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2894).jpg,"GOES ON FIRST VOYAGE
+DIES",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (0).jpg,"That moment after you throw up and your friend asks you ""YOU GOOD BRO?"" I'M FUCKIN LIT
+",4(sorrow),2(moderately),4(offensive),1(slightly),1,complementary,you,seal,text,image,v2
+image_ (2646).jpg,"How I feel after helping my parents with technology
+And I only called my dad an idiot three times!",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (3003).jpg,"I'M MAD AT YOU AND I'M GONNA BE VERY SPECIFIC IN TELLING YOU WHY
+SAID NO GIRLFRIEND EVER",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (842).jpg,"WOMAN, GET OVER HERE THIS INSTANT
+HMM, NOT BAD.",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (740).jpg,"when you eat a mint 
+While wearing a mask.",2(love),1(slightly),3(entertaining),0(non-offensive),1,complementary,you,eyes,text,image,v2
+image_ (3089).jpg,"""NEVER HATE  YOUR ENEMIES. IT AFFECTS YOUR JUDGEMENT""
+-Michael Corleone-",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3030).jpg,"The Red Queen
+@SexyMadHatter98
+Replying to @sanshodelaine and @Mort3mer
+I busted out laughing at this; I wonder if he had whiplash after turning his head so quickly.
+
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1316).jpg,"me after taking one feminist theory class
+Amen     A-woman",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (360).jpg,"IPHONE 11
+APPLE FANS 
+IPHONE 10
+apple meme",2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,apple fans;iphone 1;iphone 11,man;woman;woman,text,image,v2
+image_ (1088).jpg,"""I think I should give one of these beaytiful flowers to my human mama...to show her how much I love her!""",2(love),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2222).jpg,"I'LL GIVE THAT BITCH A STONE
+BITCHES LOVE STONES",3(anger),2(moderately),2(expressive),1(slightly),0,,,,,,v2
+image_ (3170).jpg,i mean yeah i could use facebook to catch up with my friends or i could just make increasingly obscure references to a 2 minute segment of a 20 year old simpsons episode,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1549).jpg,"be kind to life
+be kind to others
+be kind to yourself",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3012).jpg,I'VE SEEN SOME SHIT...,6(hate),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1285).jpg,"women being abused and killed in iran
+there is a guy sitting on the bus with his legs two inches apart",3(anger),2(moderately),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (32).jpg,,1(happiness),2(moderately),3(entertaining),0(non-offensive),1,image dominant,duck,dog,image,image,v2
+image_ (3496).jpg,"""THIS MEME IS SEXIST AND WRONG""
+""STOP USING IT AND ONLY USE NON-SEXIST MEMES THAT MAKE FUN OF MEN""",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (597).jpg,WORLD PEACE,1(happiness),2(moderately),3(entertaining),0(non-offensive),1,complementary,world peace,rainbow,text,image,v2
+image_ (1002).jpg,"We can change.
+Or we could walk right behind each other and look like one person going really fast.",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (382).jpg,I honestly thought my cat was a shampoo bottle for a solid 5 minutes.,1(happiness),1(slightly),3(entertaining),0(non-offensive),1,complementary,shampoo bottle,cat,text,image,v2
+image_ (1542).jpg,"I DOWNVOTED THEM.I DOWNVOTED THEM ALL
+AND NOT JUST THE SHITPOSTS,BUT THE HIGH-EFFORT MEMES,AND THE GIFS
+I HATE THEM",3(anger),2(moderately),2(expressive),1(slightly),0,,,,,,v2
+image_ (579).jpg,YOU ARE THE SUN,2(love),1(slightly),2(expressive),0(non-offensive),1,text dominant,sun,you,text,text,v2
+image_ (1598).jpg,"VOLDEMORT IS AFTER SOMETHING...SOMETHING HE DIDN'T HAVE LAST TIME.
+...A NOSE?",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (78).jpg,"Texas
+COVID19",5(fear),3(very),4(offensive),2(moderately),1,complementary,Texas;COVID19,cat;outdoor scene,text,image,v2
+image_ (3741).jpg,ROLLIN' WITH MY HOMIES,2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (255).jpg,,1(happiness),1(slightly),4(offensive),1(slightly),1,image dominant,Donald Trump,frog,image,image,v2
+image_ (3481).jpg,"I'LL BUILD A WALL
+WITH FRICKIN' LASER BEAMS.",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (282).jpg,"Apples
+Doctors",5(fear),3(very),1(interactive),0(non-offensive),1,complementary,apples;doctors,shark;woman,text,image,v2
+image_ (390).jpg,When it's so cold that even the ghost haunting your house freezes to death.,6(hate),2(moderately),4(offensive),2(moderately),1,complementary,ghost,ice,complementary,image,v2
+image_ (1848).jpg,"""Is Kim Jong-Un a good leader?"" North Koreans:
+Well yes, but actually...
+yes,
+",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (812).jpg,"REMEMBER THIS KID?
+THIS IS HIM NOW
+FEEL OLD YET?",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,Thanos,kid,image,complementary,v2
+image_ (2934).jpg,"WHAT IF GAME OF THRONES IS ACTUALLY
+LORD OF THE RINGS, THOUSANDS OF YEARS LATER?",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1850).jpg,"Kim Jong II is gone
+*ching Chong chopstick*",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1095).jpg,YOU FORGOT TO BUY ME TUNA AGAIN,4(sorrow),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (417).jpg,"Moon Mars
+Space agencies",6(hate),1(slightly),3(entertaining),0(non-offensive),1,complementary,Mars;Moon;Space agencies,dextroversion;vertical;car,text,image,v2
+image_ (3853).jpg,"GO AHEAD. SAY, ""SHUT UP, WESLEY!"" YOU BALD-HEADED FRAT!",3(anger),2(moderately),2(expressive),1(slightly),0,,,,,,v2
+image_ (1080).jpg,Wht are teh urflings looking at us?,7(surprise),1(slightly),1(interactive),0(non-offensive),1,image dominant,hat,goblet,image,image,v2
+image_ (3561).jpg,"If men could get pregnant,abortion clinics would be like Starbucks
+There would be two on every block and four in every airport",3(anger),1(slightly),4(offensive),2(moderately),0,,,,,,v2
+image_ (326).jpg,when someone remembers a small detail about you,2(love),2(moderately),2(expressive),0(non-offensive),1,complementary,you,Spongebob squarepants,text,image,v2
+image_ (3057).jpg,THAT MOMENT WHEN THE COFFEE FINALLY KICKS IN,7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3321).jpg,"HOW DO WE DESTROY THE PATRIARCHY?
+IT'S SIMPLE.WE EAT IT.",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (790).jpg,But I ? You,2(love),1(slightly),2(expressive),0(non-offensive),1,complementary,love,heart,complementary,image,v2
+image_ (512).jpg,"SO THIS IS HOW IT FEELS
+TO BE DESSERTED",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,dessert,cat,text,image,v2
+image_ (1697).jpg,"VOTE FOR HILLARY 
+I GUARANTEE SHE WILL NOT SUCK
+*read in Bill Clinton voice",1(happiness),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1899).jpg,"GIRLFRIEND 
+POCKET DIALS YOU LISTEN CAREFULLY
+TO EVERYTHING",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2438).jpg,"My cousin's pug resembles awkward moment seal...
+The resemblance is uncanny.",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1115).jpg,"But it hurts my Joey's apple.For the last time,it's not named after each individual man.",3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3404).jpg,"""I'm not great at advice,can I interest you in a sarcastic comment?""
+-Chandler Bing",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2818).jpg,"Mark Zuckerberg says Facebook is working on a 'auto meme shredder'
+not the memes!",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2002).jpg,We are all mature until somebody brings out some bubbles wrap.,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1098).jpg,NEXT TIME THEY WILL BUY FOODS THAT I LIKE,3(anger),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2930).jpg,"His dream come true
+We are getting a McDonald's!",1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1031).jpg,"I NEED YOU TO STAY LATE TONIGHT
+WE REALLY HAVE TO CATCH THAT RED DOT",1(happiness),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (638).jpg,,3(anger),1(slightly),3(entertaining),0(non-offensive),1,image dominant,policeman,cat,image,image,v2
+image_ (3018).jpg,"This woman makes the voice of Howard's mother in the big bang theory
+Now I Can Die in Peace
+You may now die in peace...",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (3026).jpg,"YOUR FACE WHEN SOMEONE READS YOUR MESSAGE BUT DOESN'T REPLY
+ALRIGHTY THEN!",7(surprise),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2792).jpg,FACEBOOK I'M YOUR CREATOR STOP TELLING ME TO SPELL-CHECK MY FUCKING LAST NAME!,3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2225).jpg,"I asked you for my money last week, where the hell is it?
+cowbelly
+tjmitecool",3(anger),2(moderately),2(expressive),2(moderately),0,,,,,,v2
+image_ (3914).jpg,THE NUMBER OF PEOPLE WHO REFUSE TO GOOGLE THEIR QUESTION IS TOO DAMN HIGH!,3(anger),1(slightly),2(expressive),1(slightly),0,,,,,,v2
+image_ (1612).jpg,WAITING FOR STEVE HARVEY MEMES LIKE...,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1765).jpg,THIS GUY TAUGHT ME HOW TO SPELL BEAUTIFUL,2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (443).jpg,"DEATH PENALTY
+ME
+SPRING BREAK",6(hate),1(slightly),4(offensive),1(slightly),1,complementary,me;death penalty;spring break,man;woman;woman,text,image,v2
+image_ (36).jpg,"USB DUCK USB DUCK
+USB DUCK USB DUCK",1(happiness),2(moderately),3(entertaining),1(slightly),1,image dominant,duck,usb,complementary,complementary,v2
+image_ (1187).jpg,"EAT A SNICKER
+WHY 
+BECAUSE YOU'RE NOT YOU WHEN YOU'RE HUNGRY
+BETTER BETTER",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (763).jpg,CONFIDENCE IS KEY YOU DO YOU,2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,key,confidence,text,text,v2
+image_ (3961).jpg,"FBI; We need to start updating our facial recognition database
+Facebook: We could do a 10 year challenge and users will do it for you
+FBI:",1(happiness),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (3205).jpg,"This portrait is not of the worst president ever.
+This is not even of the worst president of this century.",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (454).jpg,COCAINE IS A HELL OF A DRUG,2(love),1(slightly),3(entertaining),0(non-offensive),1,text dominant,a hell of drug,cocain,text,text,v2
+image_ (1374).jpg,That one friend who snaps everything,6(hate),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (1486).jpg,"train:*liiks like a famous meme*
+me:",2(love),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1237).jpg,"THIS DR. EVIL ON THE UMBRELLA CORPORATION ONE OF A KIND POSTER?
+THERE ARE JUST NO COLLECTORS FOR AUSTIN POWERS OR RESIDENT EVIL FRANCHISES.
+WILL YOU TAKE A DOLLAR FOR IT?",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (3035).jpg,"IM KIND OF GLAD YOU FUCKED UP
+YOU DIDN'T DESERVE ME ANYWAY",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (2768).jpg,HAVE YOU EVER WONDER WHY THE X-MEN TIMELINE IS SO F UP?,1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2650).jpg,"MEMES...
+AS A SERVICE!",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1767).jpg,"It's party time. P.A.R.T.Why?
+BECAUSE I GOTTA",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1418).jpg,The tables have turned,1(happiness),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2382).jpg,"I PLEDGE
+NEVER AGAIN WILL ABUSE
+MODI",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (3485).jpg,"MEXICANS TRAINING FOR DONALD TRIMP'S WALL
+Mexicans Trainning For Donald Trumps Wall LOL",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1476).jpg,"GABRIEL BORIC
+GIORGIO JACKSON
+CIVIL WAR CAPTAIN AMERICA",7(surprise),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1160).jpg,"BEFORE CAR THROTTLE,MY
+GRADES IS ALREADY WORSE
+
+AFTER CAR THROTTLE,MY
+GRADES ARE EVEN WORSE.THANKS CAR THROTTLE.",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2866).jpg,"CHUCK NORRIS CAN BAKE A CAKE
+IN THE FREEZER",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1625).jpg,"Friends: you should drink less
+Me:
+LESS
+Follow Harvey J for some henny gang shit",6(hate),2(moderately),3(entertaining),0(non-offensive),1,complementary,less,wine,text,image,v2
+image_ (371).jpg,whta kind of turtle is this,1(happiness),2(moderately),2(expressive),0(non-offensive),1,complementary,turtle,dog,text,image,v2
+image_ (3750).jpg,"Which Jim Carrey are you today?
+me irl",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (2977).jpg,"AM I THE ONLY ONE AROUND HERE
+WHO CARES ABOUT THE PRIME DIRECTIVE?",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (1265).jpg,"COME AT ME, BRO
+I HAVE A DIAPER FULL OF POOP AND I AM NOT AFRAID TO USE IT!",3(anger),1(slightly),1(interactive),1(slightly),0,,,,,,v2
+image_ (3852).jpg,DON'T JUST WISH FOR A HAPPY BIRTHDAY MAKE IT SO,1(happiness),2(moderately),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (3500).jpg,"WE SAT THROUGH THIS PIECE-OF -SHIT SCENCE
+FOR NOTHING",1(happiness),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2684).jpg,"TITANIC BE LIKE
+I NOMINATE ALL PASSENGERS FOR THE ICE BUCKET CHANLLENGE",2(love),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2759).jpg,"TRUMP IS SO BAD AT HAVING AFFAIRS WITH WOMEN
+HE GETS SUED AFTER PAYING THEM MONEY",1(happiness),2(moderately),4(offensive),3(very),0,,,,,,v2
+image_ (1579).jpg,What Harry would have looked like if Lily had married Snape,4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1900).jpg,"QUICKIE
+THERE'S NO TIME
+",4(sorrow),1(slightly),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (963).jpg,"This is Bill
+Bill is a developer in mind while designing
+Bill doesn't name his files as untitled(1).psd
+Bill doesn't stay back in office just to claim overtime meals
+Bill is smart
+Be likeBill
+Ps",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (3309).jpg,"LOGIN
+X-MEN EVOLUTION",3(anger),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (2622).jpg,"WHO WOULD WIN?
+the earth
+one man and his shorts
+",6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (569).jpg,"RAINING
+CATS AND DOGS",4(sorrow),1(slightly),3(entertaining),0(non-offensive),1,complementary,rainwater,cats and dogs,complementary,complementary,v2
+image_ (2958).jpg,Sorry you blew your whole paycheck on ren and utilities.,6(hate),1(slightly),4(offensive),1(slightly),0,,,,,,v2
+image_ (49).jpg,"People who won't updata my King fu panda memes
+Me
+The 3 people 
+Today's 17+Most Hilarious Memes-Skadoosh-(Read it)Surf Funny",1(happiness),2(moderately),2(expressive),0(non-offensive),1,complementary,me,panda,text,image,v2
+image_ (1464).jpg,"When ur roblox girlfriend gets sold into slavery
+So long,partner
+humongous,if authentic",4(sorrow),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1189).jpg,"SO TEH ACADEMY WILL NEVER GIVE ME AN OSCAR
+BUT THE REAL QUESTION IS:DO I GIVE A FUCK?
+ABSOLUTELY FUCKING NOT!",3(anger),2(moderately),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (1789).jpg,"You stop explaining yourself when you realize people only understand from their level of perception. -Jim Carrey
+Simple Capacity",6(hate),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (3679).jpg,"ANOTHER GIRL LIKE YOUR STATUS
+I BLOCK HER FOR YOU",3(anger),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2
+image_ (2414).jpg,"WHEN FLEX SEAL
+FAILS",3(anger),1(slightly),4(offensive),0(non-offensive),0,,,,,,v2
+image_ (992).jpg,"This is Bill.
+Bill likes music but he knows not everyone wants to hear what he's listening to on the 6am train.
+Bill is considerate.
+Be like Bill.",2(love),1(slightly),1(interactive),0(non-offensive),0,,,,,,v2
+image_ (442).jpg,me looking into my brain,6(hate),1(slightly),4(offensive),1(slightly),1,complementary,trash,my brain,image,text,v2
+image_ (1342).jpg,"There's always them 3 best friends  The wild one, the one who got that  IDGAF attitude, and the cute, innocent one",1(happiness),1(slightly),3(entertaining),0(non-offensive),0,,,,,,v2
+image_ (851).jpg,WHAT I ACT LIKE WHEN I SPEAK SPANISH,1(happiness),2(moderately),2(expressive),0(non-offensive),0,,,,,,v2

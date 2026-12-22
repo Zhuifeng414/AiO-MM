@@ -1,0 +1,7 @@
+# config.yaml
+env_root_path: 'path-to/AiO-Meme/'
+api_key_path: 'path-to/AiO-Meme/utils/open_ai_key.json'
+prompt_pth:  'path-to/AiO-Meme/prompt/'
+data_base_pth: 'path-to/AiO-Meme/Multifacet-Meme/'
+img_base_path: 'path-to/AiO-Meme/Multifacet-Meme/images/'
+aio_llama_path: 'path-to/AiO-Meme/AiO-LLaMAs/'
